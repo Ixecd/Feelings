@@ -1,0 +1,6 @@
+(version 1)
+# WSON-6 2x2: TI 推荐的 EP 与信号脚间隙只有 0.2mm，属于封装固有几何，不是布线问题
+(rule "U9 WSON EP gap"
+	(condition "A.insideFootprint('U9') && B.insideFootprint('U9')")
+	(constraint clearance (min 0.15mm))
+)
