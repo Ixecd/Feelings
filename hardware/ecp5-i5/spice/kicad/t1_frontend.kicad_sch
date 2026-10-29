@@ -7372,7 +7372,7 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000027")
 		(property "Reference" "R13" (at 580 177.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "100k" (at 580 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "39k" (at 580 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 580 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 580 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "R13") (unit 1))))

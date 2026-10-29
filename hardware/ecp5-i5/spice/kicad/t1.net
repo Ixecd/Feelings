@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-29T19:16:44")
+		(date "2026-10-29T19:49:42")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -3480,7 +3480,7 @@
 		)
 		(comp
 			(ref "R13")
-			(value "100k")
+			(value "39k")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
