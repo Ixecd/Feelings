@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="385" viewBox="0 0 495 385"><rect width="100%" height="100%" fill="#101a14"/>
+<line x1="264.0" y1="141.6" x2="264.0" y2="664.1" stroke="#4b5b50" stroke-width="27.5"/>
+<line x1="319.0" y1="141.6" x2="264.0" y2="141.6" stroke="#4b5b50" stroke-width="27.5"/>
+<line x1="319.0" y1="-1783.4" x2="319.0" y2="141.6" stroke="#4b5b50" stroke-width="27.5"/>
+<line x1="-0.4" y1="261.0" x2="40.8" y2="219.7" stroke="#4b5b50" stroke-width="11.0"/>
+<line x1="634.3" y1="-74.0" x2="340.6" y2="219.7" stroke="#4b5b50" stroke-width="11.0"/>
+<line x1="441.0" y1="219.7" x2="518.0" y2="219.7" stroke="#4b5b50" stroke-width="22.0"/>
+<line x1="518.0" y1="219.7" x2="-103.5" y2="219.7" stroke="#4b5b50" stroke-width="11.0"/>
+<rect x="-2.8" y="166.1" width="187.6" height="107.2" fill="none" stroke="#6fa8ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="91.0" y="162.1" font-family="Helvetica" font-size="50" fill="#8fc7ff" text-anchor="middle">R17</text>
+<rect x="12.7" y="181.2" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="40.8" y="223.7" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">1</text>
+<rect x="113.0" y="181.2" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="141.2" y="223.7" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">2</text>
+<rect x="2483.8" y="-1043.9" width="187.5" height="107.2" fill="none" stroke="#6fa8ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="2577.6" y="-1047.9" font-family="Helvetica" font-size="50" fill="#8fc7ff" text-anchor="middle">R16</text>
+<rect x="2499.2" y="-1028.8" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="2527.4" y="-986.3" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">1</text>
+<rect x="2599.6" y="-1028.8" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="2627.8" y="-986.3" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">2</text>
+<rect x="297.0" y="166.1" width="187.6" height="107.2" fill="none" stroke="#6fa8ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="390.8" y="162.1" font-family="Helvetica" font-size="50" fill="#8fc7ff" text-anchor="middle">R18</text>
+<rect x="312.4" y="181.2" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="340.6" y="223.7" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">1</text>
+<rect x="412.8" y="181.2" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="441.0" y="223.7" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">2</text>
+<rect x="-330.0" y="166.1" width="215.1" height="189.7" fill="none" stroke="#6fa8ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="-222.5" y="162.1" font-family="Helvetica" font-size="50" fill="#8fc7ff" text-anchor="middle">U7</text>
+<rect x="-314.6" y="192.2" width="81.1" height="33.0" fill="#c8b078"/>
+<text x="-274.0" y="212.7" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">1</text>
+<rect x="-314.6" y="296.7" width="81.1" height="33.0" fill="#c8b078"/>
+<text x="-274.0" y="317.2" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">2</text>
+<rect x="-211.5" y="244.5" width="81.1" height="33.0" fill="#c8b078"/>
+<text x="-170.9" y="265.0" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">3</text>
+<rect x="-1373.9" y="784.9" width="187.6" height="107.2" fill="none" stroke="#6fa8ff" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="-1280.1" y="780.9" font-family="Helvetica" font-size="50" fill="#8fc7ff" text-anchor="middle">R19</text>
+<rect x="-1358.5" y="800.0" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="-1330.3" y="842.5" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">1</text>
+<rect x="-1258.1" y="800.0" width="56.4" height="77.0" fill="#c8b078"/>
+<text x="-1229.9" y="842.5" font-family="Helvetica" font-size="30" fill="#1a1a1a" text-anchor="middle">2</text>
+<line x1="141.4" y1="219.5" x2="340.4" y2="219.5" stroke="#ff4040" stroke-width="3" stroke-dasharray="8 5"/>
+</svg>
