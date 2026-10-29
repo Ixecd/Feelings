@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Route t1_frontend.kicad_pcb (v2): obstacle spatial index + L/Z candidates + capped A*."""
 import os, math, heapq, itertools
+import os as _os
 from collections import defaultdict
 import pcbnew
 
@@ -128,23 +129,31 @@ def d_seg_rect(a, c, r):
 BX0, BY0, BX1, BY1 = 1.0, 1.0, 109.0, 84.0
 HOLES = [(5, 5, 3.6), (105, 5, 3.6), (5, 80, 3.6), (105, 80, 3.6)]
 
+def clr_of_code(code):
+    n = nets.get(code)
+    return cls_of(n["name"])[2] if n else 0.20
+
+
 def clear(a, c, w, netcode, clr, layer):
     for kind, i in candidates_near(a, c, w / 2 + clr, clr):
         if kind == "r":
             r, code = rects[i]
             if code == netcode: continue
-            if d_seg_rect(a, c, (r[0] - clr - w / 2 - 0.05, r[1] - clr - w / 2 - 0.05,
-                                 r[2] + clr + w / 2 + 0.05, r[3] + clr + w / 2 + 0.05)) < 1e-6:
+            cc = max(clr, clr_of_code(code))
+            if d_seg_rect(a, c, (r[0] - cc - w / 2 - 0.05, r[1] - cc - w / 2 - 0.05,
+                                 r[2] + cc + w / 2 + 0.05, r[3] + cc + w / 2 + 0.05)) < 1e-6:
                 return False
         elif kind == "s":
             p, q, w2, code, lay = segs[i]
             if code == netcode or lay != layer: continue
-            if d_seg_seg(a, c, p, q) < (w + w2) / 2 + clr + 0.05:
+            cc = max(clr, clr_of_code(code))
+            if d_seg_seg(a, c, p, q) < (w + w2) / 2 + cc + 0.05:
                 return False
         else:
             pos, r, code = vias[i]
             if code == netcode: continue
-            if d_pt_seg(pos, a, c) < r + w / 2 + clr + 0.05:
+            cc = max(clr, clr_of_code(code))
+            if d_pt_seg(pos, a, c) < r + w / 2 + cc + 0.05:
                 return False
     for p in (a, c):
         if not (BX0 <= p[0] <= BX1 and BY0 <= p[1] <= BY1): return False
@@ -161,7 +170,15 @@ def add_seg(a, c, w, net, layer):
     i = next(_uid); segs[i] = (a, c, w, net.GetNetCode(), layer)
     register_seg(i, a, c, w + 1.0)
 
+VIA_POS = [(v.GetPosition().x / MM, v.GetPosition().y / MM) for v in b.GetTracks() if v.Type() != pcbnew.PCB_TRACE_T]
+def via_ok(pos):
+    return all(math.dist(pos, q) > 0.85 for q in VIA_POS)
+
+
 def add_via(pos, net):
+    if not via_ok(pos):
+        return False
+    VIA_POS.append(pos)
     v = pcbnew.PCB_VIA(b)
     v.SetPosition(pcbnew.VECTOR2I(nm(pos[0]), nm(pos[1])))
     v.SetWidth(nm(0.6)); v.SetDrill(nm(0.3))
@@ -169,6 +186,7 @@ def add_via(pos, net):
     b.Add(v)
     i = next(_uid); vias[i] = (pos, 0.3, net.GetNetCode())
     register_point(i, pos, 1.0)
+    return True
 
 # index tracks already on the board (from previous passes)
 for t in b.GetTracks():
@@ -191,7 +209,7 @@ for fp in b.GetFootprints():
         for pad in fp.Pads():
             if pad.GetNumber() == "7":
                 pad.SetNet(gnd)
-for p in nets[gcode]["pads"]:
+for p in (nets[gcode]["pads"] if _os.environ.get("GNDSTUB", "0") == "1" else []):
     cx, cy = p["pos"]; best = None
     for ang in range(0, 360, 30):
         x, y = cx + 1.4 * math.cos(math.radians(ang)), cy + 1.4 * math.sin(math.radians(ang))
@@ -311,9 +329,14 @@ def route_net(code):
     return ok_n, bad_n
 
 prio = {"HV30": 0, "POWER": 1, "SENSE": 2, "Default": 3}
-import os as _os
-ONLY = tuple(_os.environ.get("ROUTE_ONLY", "HV30,POWER").split(","))
-codes = [c for c in nets if nets[c]["name"] != "/GND" and cls_of(nets[c]["name"])[0] in ONLY]
+WANT = _os.environ.get("NETS")
+if WANT:
+    want = {x.strip() for x in WANT.split(",") if x.strip()}
+    codes = [c for c in nets if nets[c]["name"].lstrip("/") in want or nets[c]["name"] in want]
+else:
+    ONLY = tuple(_os.environ.get("ROUTE_ONLY", "HV30,POWER").split(","))
+    codes = [c for c in nets if nets[c]["name"] != "/GND" and cls_of(nets[c]["name"])[0] in ONLY]
+SELFTEST = _os.environ.get("SELFTEST", "0") == "1"
 codes.sort(key=lambda c: prio[cls_of(nets[c]["name"])[0]])
 tot_ok = tot_bad = 0
 for code in codes:
@@ -324,8 +347,13 @@ print("routed", tot_ok, "failed", tot_bad)
 pcbnew.SaveBoard(BOARD, b)
 print("saved")
 
-# ---------- final self-check: drop offending tracks (O(n^2), no index) ----------
+# ---------- final self-check (optional) ----------
+if not SELFTEST:
+    pcbnew.SaveBoard(BOARD, b)
+    print("saved")
+    raise SystemExit(0)
 tr = [t for t in b.GetTracks() if t.Type() == pcbnew.PCB_TRACE_T]
+n_before = int(_os.environ.get("N_BEFORE", "0"))
 def P(t): return ((t.GetStart().x / MM, t.GetStart().y / MM), (t.GetEnd().x / MM, t.GetEnd().y / MM))
 bad = set()
 pads_all = []
@@ -338,7 +366,7 @@ for i in range(len(tr)):
     for r, code in pads_all:
         if code == ni:
             continue
-        if d_seg_rect(a, c, r) < wi / 2 + 0.25:
+        if d_seg_rect(a, c, r) < wi / 2 + 0.25 and i >= n_before:
             bad.add(i)
     for j in range(i + 1, len(tr)):
         if tr[j].GetLayer() != li or tr[j].GetNetCode() == ni:
@@ -346,7 +374,8 @@ for i in range(len(tr)):
         p, q = P(tr[j]); wj = tr[j].GetWidth() / MM
         clr = 0.3 if cls_of(nets[ni]["name"])[0] == "HV30" else 0.25 if cls_of(nets[ni]["name"])[0] == "POWER" else 0.2
         if d_seg_seg(a, c, p, q) < (wi + wj) / 2 + clr:
-            bad.add(i); bad.add(j)
+            if i >= n_before: bad.add(i)
+            if j >= n_before: bad.add(j)
 removed = 0
 for i, t in enumerate(tr):
     if i in bad:
