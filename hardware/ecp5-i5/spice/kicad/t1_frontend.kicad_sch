@@ -5,7 +5,7 @@
 	(uuid "00000000-0000-0000-0000-000000000001")
 	(paper "A0")
 	(lib_symbols
-		(symbol "Transistor_FET:BS250"
+		(symbol "Transistor_FET:BSS84"
 				(pin_names
 					(hide yes)
 				)
@@ -25,7 +25,7 @@
 						(justify left)
 					)
 				)
-				(property "Value" "BS250"
+				(property "Value" "TP0610T"
 					(at 5.08 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -36,7 +36,7 @@
 						(justify left)
 					)
 				)
-				(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+				(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 					(at 5.08 -1.905 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -61,7 +61,7 @@
 						(justify left)
 					)
 				)
-				(property "Description" "-0.18A Id, -45V Vds, P-Channel MOSFET, TO-92"
+				(property "Description" "-0.18A Id, -60V Vds, P-Channel MOSFET, SOT-23"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -83,7 +83,7 @@
 						)
 					)
 				)
-				(property "ki_fp_filters" "TO?92*"
+				(property "ki_fp_filters" "SOT?23*"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -94,7 +94,7 @@
 						)
 					)
 				)
-				(symbol "BS250_0_1"
+				(symbol "BSS84_0_1"
 					(polyline
 						(pts
 							(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -261,25 +261,7 @@
 						)
 					)
 				)
-				(symbol "BS250_1_1"
-					(pin passive line
-						(at 2.54 5.08 270)
-						(length 2.54)
-						(name "D"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
+				(symbol "BSS84_1_1"
 					(pin input line
 						(at -5.08 0 0)
 						(length 2.54)
@@ -290,7 +272,7 @@
 								)
 							)
 						)
-						(number "2"
+						(number "1"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -308,6 +290,24 @@
 								)
 							)
 						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 2.54 5.08 270)
+						(length 2.54)
+						(name "D"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
 						(number "3"
 							(effects
 								(font
@@ -319,8 +319,9 @@
 				)
 				(embedded_fonts no)
 			)
-		(symbol "Transistor_FET:2N7000"
+		(symbol "Transistor_FET:2N7002"
 				(pin_names
+					(offset 0)
 					(hide yes)
 				)
 				(exclude_from_sim no)
@@ -339,7 +340,7 @@
 						(justify left)
 					)
 				)
-				(property "Value" "2N7000"
+				(property "Value" "Q_NMOS_GSD"
 					(at 5.08 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -350,21 +351,8 @@
 						(justify left)
 					)
 				)
-				(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-					(at 5.08 -1.905 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(hide yes)
-					(effects
-						(font
-							(size 1.27 1.27)
-							(italic yes)
-						)
-						(justify left)
-					)
-				)
-				(property "Datasheet" "https://www.vishay.com/docs/70226/70226.pdf"
-					(at 5.08 -3.81 0)
+				(property "Footprint" ""
+					(at 5.08 2.54 0)
 					(show_name no)
 					(do_not_autoplace no)
 					(hide yes)
@@ -372,10 +360,9 @@
 						(font
 							(size 1.27 1.27)
 						)
-						(justify left)
 					)
 				)
-				(property "Description" "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92"
+				(property "Datasheet" ""
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -386,7 +373,7 @@
 						)
 					)
 				)
-				(property "ki_keywords" "N-Channel MOSFET Logic-Level"
+				(property "Description" "N-MOSFET transistor, gate/source/drain"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -397,7 +384,7 @@
 						)
 					)
 				)
-				(property "ki_fp_filters" "TO?92*"
+				(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -408,7 +395,7 @@
 						)
 					)
 				)
-				(symbol "2N7000_0_1"
+				(symbol "2N7002_0_1"
 					(polyline
 						(pts
 							(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -552,7 +539,7 @@
 					)
 					(polyline
 						(pts
-							(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+							(xy 2.921 0.381) (xy 3.683 0.381)
 						)
 						(stroke
 							(width 0)
@@ -575,11 +562,11 @@
 						)
 					)
 				)
-				(symbol "2N7000_1_1"
-					(pin passive line
-						(at 2.54 -5.08 90)
+				(symbol "2N7002_1_1"
+					(pin input line
+						(at -5.08 0 0)
 						(length 2.54)
-						(name "S"
+						(name "G"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -594,10 +581,10 @@
 							)
 						)
 					)
-					(pin input line
-						(at -5.08 0 0)
+					(pin passive line
+						(at 2.54 -5.08 90)
 						(length 2.54)
-						(name "G"
+						(name "S"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -633,7 +620,7 @@
 				)
 				(embedded_fonts no)
 			)
-		(symbol "Transistor_BJT:2N3904"
+		(symbol "Transistor_BJT:MMBT3904"
 				(pin_names
 					(offset 0)
 					(hide yes)
@@ -654,7 +641,7 @@
 						(justify left)
 					)
 				)
-				(property "Value" "Q_NPN_EBC"
+				(property "Value" "Q_NPN_BEC"
 					(at 5.08 -1.27 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -687,7 +674,7 @@
 						)
 					)
 				)
-				(property "Description" "NPN transistor, emitter/base/collector"
+				(property "Description" "NPN transistor, base/emitter/collector"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -709,7 +696,7 @@
 						)
 					)
 				)
-				(property "Sim.Pins" "1=E 2=B 3=C"
+				(property "Sim.Pins" "1=B 2=E 3=C"
 					(at 0 0 0)
 					(show_name no)
 					(do_not_autoplace no)
@@ -731,7 +718,7 @@
 						)
 					)
 				)
-				(symbol "2N3904_0_1"
+				(symbol "MMBT3904_0_1"
 					(polyline
 						(pts
 							(xy -2.54 0) (xy 0.635 0)
@@ -768,7 +755,7 @@
 						)
 					)
 				)
-				(symbol "2N3904_1_1"
+				(symbol "MMBT3904_1_1"
 					(polyline
 						(pts
 							(xy 0.635 0.635) (xy 2.54 2.54)
@@ -805,10 +792,10 @@
 							(type outline)
 						)
 					)
-					(pin passive line
-						(at 2.54 -5.08 90)
+					(pin input line
+						(at -5.08 0 0)
 						(length 2.54)
-						(name "E"
+						(name "B"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -823,10 +810,10 @@
 							)
 						)
 					)
-					(pin input line
-						(at -5.08 0 0)
+					(pin passive line
+						(at 2.54 -5.08 90)
 						(length 2.54)
-						(name "B"
+						(name "E"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -1352,307 +1339,6 @@
 							)
 						)
 						(number "5"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
-				)
-				(embedded_fonts no)
-			)
-		(symbol "Transistor_FET:2N7002"
-				(pin_names
-					(offset 0)
-					(hide yes)
-				)
-				(exclude_from_sim no)
-				(in_bom yes)
-				(on_board yes)
-				(in_pos_files yes)
-				(duplicate_pin_numbers_are_jumpers no)
-				(property "Reference" "Q"
-					(at 5.08 1.905 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-						(justify left)
-					)
-				)
-				(property "Value" "Q_NMOS_GSD"
-					(at 5.08 0 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-						(justify left)
-					)
-				)
-				(property "Footprint" ""
-					(at 5.08 2.54 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(hide yes)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(property "Datasheet" ""
-					(at 0 0 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(hide yes)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(property "Description" "N-MOSFET transistor, gate/source/drain"
-					(at 0 0 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(hide yes)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
-					(at 0 0 0)
-					(show_name no)
-					(do_not_autoplace no)
-					(hide yes)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(symbol "2N7002_0_1"
-					(polyline
-						(pts
-							(xy 0.254 1.905) (xy 0.254 -1.905)
-						)
-						(stroke
-							(width 0.254)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 0.254 0) (xy -2.54 0)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 0.762 2.286) (xy 0.762 1.27)
-						)
-						(stroke
-							(width 0.254)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 0.762 0.508) (xy 0.762 -0.508)
-						)
-						(stroke
-							(width 0.254)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 0.762 -1.27) (xy 0.762 -2.286)
-						)
-						(stroke
-							(width 0.254)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type outline)
-						)
-					)
-					(circle
-						(center 1.651 0)
-						(radius 2.794)
-						(stroke
-							(width 0.254)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 2.54 2.54) (xy 2.54 1.778)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(circle
-						(center 2.54 1.778)
-						(radius 0.254)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type outline)
-						)
-					)
-					(circle
-						(center 2.54 -1.778)
-						(radius 0.254)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type outline)
-						)
-					)
-					(polyline
-						(pts
-							(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 2.921 0.381) (xy 3.683 0.381)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-					(polyline
-						(pts
-							(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-						)
-						(stroke
-							(width 0)
-							(type default)
-						)
-						(fill
-							(type none)
-						)
-					)
-				)
-				(symbol "2N7002_1_1"
-					(pin input line
-						(at -5.08 0 0)
-						(length 2.54)
-						(name "G"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "1"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
-					(pin passive line
-						(at 2.54 -5.08 90)
-						(length 2.54)
-						(name "S"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "2"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-					)
-					(pin passive line
-						(at 2.54 5.08 270)
-						(length 2.54)
-						(name "D"
-							(effects
-								(font
-									(size 1.27 1.27)
-								)
-							)
-						)
-						(number "3"
 							(effects
 								(font
 									(size 1.27 1.27)
@@ -7368,74 +7054,74 @@
 			)
 	)
 	(symbol
-		(lib_id "Transistor_FET:BS250")
+		(lib_id "Transistor_FET:BSS84")
 		(at 130 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000001")
 		(property "Reference" "Q1" (at 130 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "BS250" (at 130 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 130 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "BSS84" (at 130 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 130 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 130 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q1") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_FET:BS250")
+		(lib_id "Transistor_FET:BSS84")
 		(at 280 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000002")
 		(property "Reference" "Q2" (at 280 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "BS250" (at 280 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 280 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "BSS84" (at 280 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 280 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 280 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q2") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_FET:2N7000")
+		(lib_id "Transistor_FET:2N7002")
 		(at 180 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000003")
 		(property "Reference" "Q3" (at 180 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "2N7000" (at 180 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 180 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "2N7002" (at 180 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 180 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 180 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q3") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_FET:2N7000")
+		(lib_id "Transistor_FET:2N7002")
 		(at 80 130 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000004")
 		(property "Reference" "Q4" (at 80 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "2N7000" (at 80 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 80 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "2N7002" (at 80 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 80 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 80 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q4") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
+		(lib_id "Transistor_BJT:MMBT3904")
 		(at 80 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000005")
 		(property "Reference" "Q5" (at 80 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "2N3904" (at 80 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 80 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "MMBT3904" (at 80 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 80 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 80 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q5") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
+		(lib_id "Transistor_BJT:MMBT3904")
 		(at 230 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000006")
 		(property "Reference" "Q6" (at 230 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "2N3904" (at 230 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 230 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "MMBT3904" (at 230 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 230 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 230 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q6") (unit 1))))
 	)
@@ -7548,26 +7234,26 @@
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U3") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_FET:2N7000")
+		(lib_id "Transistor_FET:2N7002")
 		(at 530 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000016")
 		(property "Reference" "Q7" (at 530 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "2N7000" (at 530 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 530 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "2N7002" (at 530 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 530 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 530 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q7") (unit 1))))
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
+		(lib_id "Transistor_BJT:MMBT3904")
 		(at 580 80 0)
 		(unit 1)
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000017")
 		(property "Reference" "Q8" (at 580 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "2N3904" (at 580 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 580 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "MMBT3904" (at 580 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 580 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 580 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "Q8") (unit 1))))
 	)
@@ -7675,7 +7361,7 @@
 		(uuid "00000000-0000-0000-0000-000000000026")
 		(property "Reference" "RV1" (at 530 177.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "1k" (at 530 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical" (at 530 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_3214G_Horizontal" (at 530 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 530 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "RV1") (unit 1))))
 	)
@@ -7722,8 +7408,8 @@
 		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
 		(uuid "00000000-0000-0000-0000-000000000030")
 		(property "Reference" "C2" (at 80 397.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "3.3u" (at 80 402.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm" (at 80 400 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "4.7u/100V" (at 80 402.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric" (at 80 400 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 80 400 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "C2") (unit 1))))
 	)
@@ -7987,7 +7673,7 @@
 		(uuid "00000000-0000-0000-0000-000000000052")
 		(property "Reference" "J3" (at 1250 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SENSE" (at 1250 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 1250 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left" (at 1250 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1250 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "J3") (unit 1))))
 	)
@@ -7999,7 +7685,7 @@
 		(uuid "00000000-0000-0000-0000-000000000053")
 		(property "Reference" "U1" (at 880 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 880 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 1))))
 	)
@@ -8011,7 +7697,7 @@
 		(uuid "00000000-0000-0000-0000-000000000054")
 		(property "Reference" "U1" (at 930 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 930 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 930 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 930 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 930 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 2))))
 	)
@@ -8023,7 +7709,7 @@
 		(uuid "00000000-0000-0000-0000-000000000055")
 		(property "Reference" "U1" (at 980 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 980 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 980 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 980 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 980 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 3))))
 	)
@@ -8035,7 +7721,7 @@
 		(uuid "00000000-0000-0000-0000-000000000056")
 		(property "Reference" "U1" (at 1030 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 1030 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 1030 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 1030 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1030 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 4))))
 	)
@@ -8047,7 +7733,7 @@
 		(uuid "00000000-0000-0000-0000-000000000057")
 		(property "Reference" "U1" (at 1080 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 1080 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 1080 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 1080 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1080 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 5))))
 	)
@@ -8059,7 +7745,7 @@
 		(uuid "00000000-0000-0000-0000-000000000058")
 		(property "Reference" "U1" (at 1130 127.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 1130 132.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 1130 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 1130 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1130 130 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 6))))
 	)
@@ -8071,7 +7757,7 @@
 		(uuid "00000000-0000-0000-0000-000000000059")
 		(property "Reference" "U1" (at 880 162.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC04" (at 880 167.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 165 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 165 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 165 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U1") (unit 7))))
 	)
@@ -8083,7 +7769,7 @@
 		(uuid "00000000-0000-0000-0000-000000000060")
 		(property "Reference" "U2" (at 880 177.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 880 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U2") (unit 1))))
 	)
@@ -8095,7 +7781,7 @@
 		(uuid "00000000-0000-0000-0000-000000000061")
 		(property "Reference" "U2" (at 930 177.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 930 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 930 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 930 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 930 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U2") (unit 2))))
 	)
@@ -8107,7 +7793,7 @@
 		(uuid "00000000-0000-0000-0000-000000000062")
 		(property "Reference" "U2" (at 980 177.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 980 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 980 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 980 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 980 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U2") (unit 3))))
 	)
@@ -8119,7 +7805,7 @@
 		(uuid "00000000-0000-0000-0000-000000000063")
 		(property "Reference" "U2" (at 1030 177.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 1030 182.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 1030 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 1030 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1030 180 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U2") (unit 4))))
 	)
@@ -8131,7 +7817,7 @@
 		(uuid "00000000-0000-0000-0000-000000000064")
 		(property "Reference" "U2" (at 880 212.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 880 217.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 215 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 215 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 215 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U2") (unit 5))))
 	)
@@ -8179,7 +7865,7 @@
 		(uuid "00000000-0000-0000-0000-000000000068")
 		(property "Reference" "U5" (at 880 447.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC00" (at 880 452.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U5") (unit 1))))
 	)
@@ -8191,7 +7877,7 @@
 		(uuid "00000000-0000-0000-0000-000000000069")
 		(property "Reference" "U5" (at 930 447.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC00" (at 930 452.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 930 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 930 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 930 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U5") (unit 2))))
 	)
@@ -8203,7 +7889,7 @@
 		(uuid "00000000-0000-0000-0000-000000000070")
 		(property "Reference" "U5" (at 980 447.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC00" (at 980 452.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 980 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 980 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 980 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U5") (unit 3))))
 	)
@@ -8215,7 +7901,7 @@
 		(uuid "00000000-0000-0000-0000-000000000071")
 		(property "Reference" "U5" (at 1030 447.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC00" (at 1030 452.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 1030 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 1030 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1030 450 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U5") (unit 4))))
 	)
@@ -8227,7 +7913,7 @@
 		(uuid "00000000-0000-0000-0000-000000000072")
 		(property "Reference" "U5" (at 880 482.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC00" (at 880 487.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 485 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 485 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 485 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U5") (unit 5))))
 	)
@@ -8239,7 +7925,7 @@
 		(uuid "00000000-0000-0000-0000-000000000073")
 		(property "Reference" "U6" (at 880 497.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 880 502.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U6") (unit 1))))
 	)
@@ -8251,7 +7937,7 @@
 		(uuid "00000000-0000-0000-0000-000000000074")
 		(property "Reference" "U6" (at 930 497.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 930 502.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 930 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 930 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 930 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U6") (unit 2))))
 	)
@@ -8263,7 +7949,7 @@
 		(uuid "00000000-0000-0000-0000-000000000075")
 		(property "Reference" "U6" (at 980 497.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 980 502.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 980 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 980 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 980 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U6") (unit 3))))
 	)
@@ -8275,7 +7961,7 @@
 		(uuid "00000000-0000-0000-0000-000000000076")
 		(property "Reference" "U6" (at 1030 497.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 1030 502.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 1030 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 1030 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1030 500 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U6") (unit 4))))
 	)
@@ -8287,7 +7973,7 @@
 		(uuid "00000000-0000-0000-0000-000000000077")
 		(property "Reference" "U6" (at 880 532.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "SN74HC08" (at 880 537.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm" (at 880 535 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 880 535 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 880 535 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "U6") (unit 5))))
 	)
@@ -8371,7 +8057,7 @@
 		(uuid "00000000-0000-0000-0000-000000000084")
 		(property "Reference" "J1" (at 1200 77.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "CTRL" (at 1200 82.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" (at 1200 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Left" (at 1200 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1200 80 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "J1") (unit 1))))
 	)
@@ -8383,7 +8069,7 @@
 		(uuid "00000000-0000-0000-0000-000000000085")
 		(property "Reference" "J2" (at 230 397.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "ELECTRODE" (at 230 402.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm" (at 230 400 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left" (at 230 400 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 230 400 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "J2") (unit 1))))
 	)
@@ -8575,7 +8261,7 @@
 		(uuid "00000000-0000-0000-0000-000000000101")
 		(property "Reference" "J4" (at 680 647.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "BAT" (at 680 652.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 680 650 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left" (at 680 650 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 680 650 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "J4") (unit 1))))
 	)
@@ -8851,7 +8537,7 @@
 		(uuid "00000000-0000-0000-0000-000000000124")
 		(property "Reference" "H1" (at 1210 617.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "M2.5" (at 1210 622.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1210 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5" (at 1210 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1210 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H1") (unit 1))))
 	)
@@ -8863,7 +8549,7 @@
 		(uuid "00000000-0000-0000-0000-000000000125")
 		(property "Reference" "H2" (at 1390 617.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "M2.5" (at 1390 622.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1390 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5" (at 1390 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1390 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H2") (unit 1))))
 	)
@@ -8875,7 +8561,7 @@
 		(uuid "00000000-0000-0000-0000-000000000126")
 		(property "Reference" "H3" (at 1210 757.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "M2.5" (at 1210 762.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1210 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5" (at 1210 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1210 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H3") (unit 1))))
 	)
@@ -8887,7 +8573,7 @@
 		(uuid "00000000-0000-0000-0000-000000000127")
 		(property "Reference" "H4" (at 1390 757.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "M2.5" (at 1390 762.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1390 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5" (at 1390 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 1390 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H4") (unit 1))))
 	)

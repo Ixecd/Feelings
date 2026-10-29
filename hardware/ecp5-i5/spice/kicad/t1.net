@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-29T16:12:58")
+		(date "2026-10-29T16:16:45")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -110,12 +110,12 @@
 		)
 		(comp
 			(ref "C2")
-			(value "3.3u")
-			(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm")
+			(value "4.7u/100V")
+			(footprint "Capacitor_SMD:C_1812_4532Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm")
+					(name "Footprint") "Capacitor_SMD:C_1812_4532Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -1818,11 +1818,11 @@
 		(comp
 			(ref "H1")
 			(value "M2.5")
-			(footprint "MountingHole:MountingHole_2.6mm_M2.5")
+			(footprint "MountingHole:MountingHole_2.7mm_M2.5")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_2.6mm_M2.5")
+					(name "Footprint") "MountingHole:MountingHole_2.7mm_M2.5")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -1865,11 +1865,11 @@
 		(comp
 			(ref "H2")
 			(value "M2.5")
-			(footprint "MountingHole:MountingHole_2.6mm_M2.5")
+			(footprint "MountingHole:MountingHole_2.7mm_M2.5")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_2.6mm_M2.5")
+					(name "Footprint") "MountingHole:MountingHole_2.7mm_M2.5")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -1912,11 +1912,11 @@
 		(comp
 			(ref "H3")
 			(value "M2.5")
-			(footprint "MountingHole:MountingHole_2.6mm_M2.5")
+			(footprint "MountingHole:MountingHole_2.7mm_M2.5")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_2.6mm_M2.5")
+					(name "Footprint") "MountingHole:MountingHole_2.7mm_M2.5")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -1959,11 +1959,11 @@
 		(comp
 			(ref "H4")
 			(value "M2.5")
-			(footprint "MountingHole:MountingHole_2.6mm_M2.5")
+			(footprint "MountingHole:MountingHole_2.7mm_M2.5")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "MountingHole:MountingHole_2.6mm_M2.5")
+					(name "Footprint") "MountingHole:MountingHole_2.7mm_M2.5")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2006,11 +2006,11 @@
 		(comp
 			(ref "J1")
 			(value "CTRL")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Left")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Left")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2078,11 +2078,11 @@
 		(comp
 			(ref "J2")
 			(value "ELECTRODE")
-			(footprint "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2132,11 +2132,11 @@
 		(comp
 			(ref "J3")
 			(value "SENSE")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2186,11 +2186,11 @@
 		(comp
 			(ref "J4")
 			(value "BAT")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2347,12 +2347,12 @@
 		)
 		(comp
 			(ref "Q1")
-			(value "BS250")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "BSS84")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2361,8 +2361,8 @@
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "BS250")
-				(description "-0.18A Id, -45V Vds, P-Channel MOSFET, TO-92")
+				(part "BSS84")
+				(description "-0.18A Id, -60V Vds, P-Channel MOSFET, SOT-23")
 			)
 			(property
 				(name "Sheetname")
@@ -2378,7 +2378,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "SOT?23*")
 			)
 			(sheetpath
 				(names "/")
@@ -2390,13 +2390,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "1")
 						)
 						(pin
 							(num "3")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -2404,12 +2404,12 @@
 		)
 		(comp
 			(ref "Q2")
-			(value "BS250")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "BSS84")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2418,8 +2418,8 @@
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "BS250")
-				(description "-0.18A Id, -45V Vds, P-Channel MOSFET, TO-92")
+				(part "BSS84")
+				(description "-0.18A Id, -60V Vds, P-Channel MOSFET, SOT-23")
 			)
 			(property
 				(name "Sheetname")
@@ -2435,7 +2435,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "SOT?23*")
 			)
 			(sheetpath
 				(names "/")
@@ -2447,13 +2447,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "1")
 						)
 						(pin
 							(num "3")
+						)
+						(pin
+							(num "2")
 						)
 					)
 				)
@@ -2461,12 +2461,12 @@
 		)
 		(comp
 			(ref "Q3")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2475,8 +2475,8 @@
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+				(part "2N7002")
+				(description "N-MOSFET transistor, gate/source/drain")
 			)
 			(property
 				(name "Sheetname")
@@ -2488,11 +2488,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "transistor NMOS N-MOS N-MOSFET")
 			)
 			(sheetpath
 				(names "/")
@@ -2504,13 +2500,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
+							(num "2")
 						)
 					)
 				)
@@ -2518,12 +2514,12 @@
 		)
 		(comp
 			(ref "Q4")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2532,8 +2528,8 @@
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+				(part "2N7002")
+				(description "N-MOSFET transistor, gate/source/drain")
 			)
 			(property
 				(name "Sheetname")
@@ -2545,11 +2541,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "transistor NMOS N-MOS N-MOSFET")
 			)
 			(sheetpath
 				(names "/")
@@ -2561,13 +2553,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
+							(num "2")
 						)
 					)
 				)
@@ -2575,12 +2567,12 @@
 		)
 		(comp
 			(ref "Q5")
-			(value "2N3904")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "MMBT3904")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2589,8 +2581,8 @@
 			)
 			(libsource
 				(lib "Transistor_BJT")
-				(part "2N3904")
-				(description "NPN transistor, emitter/base/collector")
+				(part "MMBT3904")
+				(description "NPN transistor, base/emitter/collector")
 			)
 			(property
 				(name "Sheetname")
@@ -2614,13 +2606,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
+							(num "2")
 						)
 					)
 				)
@@ -2628,12 +2620,12 @@
 		)
 		(comp
 			(ref "Q6")
-			(value "2N3904")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "MMBT3904")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2642,8 +2634,8 @@
 			)
 			(libsource
 				(lib "Transistor_BJT")
-				(part "2N3904")
-				(description "NPN transistor, emitter/base/collector")
+				(part "MMBT3904")
+				(description "NPN transistor, base/emitter/collector")
 			)
 			(property
 				(name "Sheetname")
@@ -2667,13 +2659,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
+							(num "2")
 						)
 					)
 				)
@@ -2681,12 +2673,12 @@
 		)
 		(comp
 			(ref "Q7")
-			(value "2N7000")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "2N7002")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2695,8 +2687,8 @@
 			)
 			(libsource
 				(lib "Transistor_FET")
-				(part "2N7000")
-				(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+				(part "2N7002")
+				(description "N-MOSFET transistor, gate/source/drain")
 			)
 			(property
 				(name "Sheetname")
@@ -2708,11 +2700,7 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "N-Channel MOSFET Logic-Level")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "TO?92*")
+				(value "transistor NMOS N-MOS N-MOSFET")
 			)
 			(sheetpath
 				(names "/")
@@ -2724,13 +2712,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
+							(num "2")
 						)
 					)
 				)
@@ -2738,12 +2726,12 @@
 		)
 		(comp
 			(ref "Q8")
-			(value "2N3904")
-			(footprint "Package_TO_SOT_THT:TO-92_Inline")
+			(value "MMBT3904")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2752,8 +2740,8 @@
 			)
 			(libsource
 				(lib "Transistor_BJT")
-				(part "2N3904")
-				(description "NPN transistor, emitter/base/collector")
+				(part "MMBT3904")
+				(description "NPN transistor, base/emitter/collector")
 			)
 			(property
 				(name "Sheetname")
@@ -2777,13 +2765,13 @@
 					(name "A")
 					(pins
 						(pin
-							(num "2")
+							(num "1")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "1")
+							(num "2")
 						)
 					)
 				)
@@ -4735,11 +4723,11 @@
 		(comp
 			(ref "RV1")
 			(value "1k")
-			(footprint "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
+			(footprint "Potentiometer_SMD:Potentiometer_Bourns_3214G_Horizontal")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
+					(name "Footprint") "Potentiometer_SMD:Potentiometer_Bourns_3214G_Horizontal")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -5047,11 +5035,11 @@
 		(comp
 			(ref "U1")
 			(value "SN74HC04")
-			(footprint "Package_DIP:DIP-14_W7.62mm")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -5171,11 +5159,11 @@
 		(comp
 			(ref "U2")
 			(value "SN74HC08")
-			(footprint "Package_DIP:DIP-14_W7.62mm")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -5431,11 +5419,11 @@
 		(comp
 			(ref "U5")
 			(value "SN74HC00")
-			(footprint "Package_DIP:DIP-14_W7.62mm")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -5544,11 +5532,11 @@
 		(comp
 			(ref "U6")
 			(value "SN74HC08")
-			(footprint "Package_DIP:DIP-14_W7.62mm")
+			(footprint "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Package_DIP:DIP-14_W7.62mm")
+					(name "Footprint") "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -7061,13 +7049,13 @@
 		)
 		(libpart
 			(lib "Transistor_BJT")
-			(part "2N3904")
-			(description "NPN transistor, emitter/base/collector")
+			(part "MMBT3904")
+			(description "NPN transistor, base/emitter/collector")
 			(fields
 				(field
 					(name "Reference") "Q")
 				(field
-					(name "Value") "Q_NPN_EBC")
+					(name "Value") "Q_NPN_BEC")
 				(field
 					(name "Footprint")
 				)
@@ -7075,64 +7063,26 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "NPN transistor, emitter/base/collector")
+					(name "Description") "NPN transistor, base/emitter/collector")
 				(field
 					(name "Sim.Device") "NPN")
 				(field
-					(name "Sim.Pins") "1=E 2=B 3=C")
+					(name "Sim.Pins") "1=B 2=E 3=C")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "E")
-					(type "passive")
-				)
-				(pin
-					(num "2")
 					(name "B")
 					(type "input")
 				)
 				(pin
+					(num "2")
+					(name "E")
+					(type "passive")
+				)
+				(pin
 					(num "3")
 					(name "C")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Transistor_FET")
-			(part "2N7000")
-			(description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			(docs "https://www.vishay.com/docs/70226/70226.pdf")
-			(footprints
-				(fp "TO?92*")
-			)
-			(fields
-				(field
-					(name "Reference") "Q")
-				(field
-					(name "Value") "2N7000")
-				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
-				(field
-					(name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "S")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "G")
-					(type "input")
-				)
-				(pin
-					(num "3")
-					(name "D")
 					(type "passive")
 				)
 			)
@@ -7175,38 +7125,38 @@
 		)
 		(libpart
 			(lib "Transistor_FET")
-			(part "BS250")
-			(description "-0.18A Id, -45V Vds, P-Channel MOSFET, TO-92")
+			(part "BSS84")
+			(description "-0.18A Id, -60V Vds, P-Channel MOSFET, SOT-23")
 			(docs "http://www.vishay.com/docs/70209/70209.pdf")
 			(footprints
-				(fp "TO?92*")
+				(fp "SOT?23*")
 			)
 			(fields
 				(field
 					(name "Reference") "Q")
 				(field
-					(name "Value") "BS250")
+					(name "Value") "TP0610T")
 				(field
-					(name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "http://www.vishay.com/docs/70209/70209.pdf")
 				(field
-					(name "Description") "-0.18A Id, -45V Vds, P-Channel MOSFET, TO-92")
+					(name "Description") "-0.18A Id, -60V Vds, P-Channel MOSFET, SOT-23")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "D")
-					(type "passive")
-				)
-				(pin
-					(num "2")
 					(name "G")
 					(type "input")
 				)
 				(pin
-					(num "3")
+					(num "2")
 					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
 					(type "passive")
 				)
 			)
@@ -7526,14 +7476,14 @@
 			(class "Default")
 			(node
 				(ref "Q3")
-				(pin "1")
-				(pinfunction "S_1")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "Q4")
-				(pin "1")
-				(pinfunction "S_1")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
@@ -7789,8 +7739,8 @@
 			)
 			(node
 				(ref "Q1")
-				(pin "2")
-				(pinfunction "G_2")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -7817,8 +7767,8 @@
 			)
 			(node
 				(ref "Q2")
-				(pin "2")
-				(pinfunction "G_2")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -7954,20 +7904,20 @@
 			)
 			(node
 				(ref "Q5")
-				(pin "1")
-				(pinfunction "E_1")
+				(pin "2")
+				(pinfunction "E_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "Q6")
-				(pin "1")
-				(pinfunction "E_1")
+				(pin "2")
+				(pinfunction "E_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "Q8")
-				(pin "1")
-				(pinfunction "E_1")
+				(pin "2")
+				(pinfunction "E_2")
 				(pintype "passive")
 			)
 			(node
@@ -8285,8 +8235,8 @@
 			(class "Default")
 			(node
 				(ref "Q3")
-				(pin "2")
-				(pinfunction "G_2")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -8306,8 +8256,8 @@
 			(class "Default")
 			(node
 				(ref "Q4")
-				(pin "2")
-				(pinfunction "G_2")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -8327,8 +8277,8 @@
 			(class "Default")
 			(node
 				(ref "Q5")
-				(pin "2")
-				(pinfunction "B_2")
+				(pin "1")
+				(pinfunction "B_1")
 				(pintype "input")
 			)
 			(node
@@ -8348,8 +8298,8 @@
 			(class "Default")
 			(node
 				(ref "Q6")
-				(pin "2")
-				(pinfunction "B_2")
+				(pin "1")
+				(pinfunction "B_1")
 				(pintype "input")
 			)
 			(node
@@ -8374,8 +8324,8 @@
 			)
 			(node
 				(ref "Q1")
-				(pin "1")
-				(pinfunction "D_1")
+				(pin "3")
+				(pinfunction "D_3")
 				(pintype "passive")
 			)
 			(node
@@ -8409,8 +8359,8 @@
 			)
 			(node
 				(ref "Q2")
-				(pin "1")
-				(pinfunction "D_1")
+				(pin "3")
+				(pinfunction "D_3")
 				(pintype "passive")
 			)
 			(node
@@ -8476,8 +8426,8 @@
 			(class "Default")
 			(node
 				(ref "Q8")
-				(pin "2")
-				(pinfunction "B_2")
+				(pin "1")
+				(pinfunction "B_1")
 				(pintype "input")
 			)
 			(node
@@ -8497,8 +8447,8 @@
 			(class "Default")
 			(node
 				(ref "Q7")
-				(pin "2")
-				(pinfunction "G_2")
+				(pin "1")
+				(pinfunction "G_1")
 				(pintype "input")
 			)
 			(node
@@ -8533,8 +8483,8 @@
 			(class "Default")
 			(node
 				(ref "Q7")
-				(pin "1")
-				(pinfunction "S_1")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
@@ -8892,14 +8842,14 @@
 			)
 			(node
 				(ref "Q1")
-				(pin "3")
-				(pinfunction "S_3")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node
 				(ref "Q2")
-				(pin "3")
-				(pinfunction "S_3")
+				(pin "2")
+				(pinfunction "S_2")
 				(pintype "passive")
 			)
 			(node

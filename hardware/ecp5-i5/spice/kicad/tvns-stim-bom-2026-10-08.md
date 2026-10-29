@@ -1,7 +1,8 @@
 # tVNS T1 刺激前端 · BOM（自动生成自 `t1_frontend.kicad_sch`）— 2026-10-08
 
 > 参数依据：`tvns-stim-params-mainstream-2026-10-08.md`（30V / 4-5.5mA / Rsense=100Ω / OPA171 / A+C anti-windup）。
-> 封装默认走 SMD；功率/高压/非极性要求处已在备注标出。
+> **2026-10-29 起全贴片（B 路线）**：TO-92→SOT-23、DIP-14→SOIC-14、直插电位器/端子/薄膜电容全部换 SMD。
+> 目的：整板交给嘉立创贴，零手焊（面包板只做草稿，见 pcb-plan）。
 
 ## 无源
 
@@ -20,22 +21,22 @@
 | R17 | 39k | 0805 | 1% · TL431 分压 |
 | R18 | 1k | 0805 | 1% · TL431 分压 |
 | R19 | 10k | 0805 | 1% · TL431 偏置 |
-| RV1 | 1k 电位器 | 直插/SMD | 电流设定 |
+| RV1 | 1k 微调 | **SMD 3214G**（Bourns 3214G-1-102E）| 电流设定 |
 | C1 | 0.47n | 0603 | C0G · Cvf 软启动 |
-| **C2** | **3.3µF** | **薄膜 63V** | **★非极性隔直（PET/MKP，非 X7R）** |
+| **C2** | **4.7µF/100V** | **1812 X7R** | **★非极性隔直（SMD 化：薄膜改 MLCC；30V 偏压下 C_eff 约 −40%，实测再校）** |
 | C3–C8 | 100n | 0603 | X7R · 去耦（30V 轨需 ≥50V）|
 
 ## 有源
 
 | 位号 | 型号 | 封装 | 备注 |
 |---|---|---|---|
-| Q1, Q2 | **BS250**（P-MOS）| TO-92 | 高边；Vgs ≤±20V（故 12V 钳位必需）|
-| Q3, Q4, Q7 | **2N7000**（N-MOS）| TO-92 | 低边 ×2 + sink QS |
-| Q5, Q6, Q8 | **2N3904**（NPN）| TO-92 | 电平移位 ×2 + QD |
+| Q1, Q2 | **BSS84**（P-MOS, −50V/−130mA/10Ω）| **SOT-23** | 高边；Vgs ≤±20V（故 12V 钳位必需）；BS250 已 EOL，且 SOT-23 脚位无歧义 |
+| Q3, Q4, Q7 | **2N7002**（N-MOS）| **SOT-23** | 低边 ×2 + sink QS |
+| Q5, Q6, Q8 | **MMBT3904**（NPN）| **SOT-23** | 电平移位 ×2 + QD |
 | Q9 | **2N7002**（N-MOS）| SOT-23 | anti-windup 开关 |
-| U1 | **SN74HC04** | DIP-14 / SOIC-14 | 六反相 |
-| U2, U6 | **SN74HC08** | DIP-14 / SOIC-14 | 四与门（U2 逻辑、U6 EN&safe）|
-| U5 | **SN74HC00** | DIP-14 / SOIC-14 | 四 NAND（SR 锁存）|
+| U1 | **SN74HC04D** | **SOIC-14** | 六反相 |
+| U2, U6 | **SN74HC08D** | **SOIC-14** | 四与门（U2 逻辑、U6 EN&safe）|
+| U5 | **SN74HC00D** | **SOIC-14** | 四 NAND（SR 锁存）|
 | U3 | **OPA171** | SOT-23-5 | 恒流 sink 运放（**改吃 VS=30V**，12V 轨已砍）|
 | U4 | **LM393** | SOIC-8 | 过流比较器 |
 | U7 | **TL431** | SOT-23 | 2.5V 基准 → 60mV |
@@ -46,8 +47,8 @@
 |---|---|---|---|
 | D1, D2 | 12V 稳压管 | SOD-123 | HS 栅↔源钳位（防 30V 击穿栅氧）|
 | D3, D4 | **36V 双向钳位/TVS** | SMA | OVP 跨电极（★同值、按整对实测再定）|
-| J1 | 1×8 排针 2.54mm | PinHeader | 控制接口：VS_IN/12V_IN/5V_IN/GND/IN1/IN2/EN//TRIP_RST |
-| J2 | 1×2 接线端子 | TerminalBlock | 电极输出（挂 C2 隔直 + D3/D4 OVP）|
+| J1 | 1×8 排针 2.54mm | **SMD PinHeader** | 控制接口：VS_IN/VBAT/5V_IN/GND/IN1/IN2/EN/TRIP_RST |
+| J2 | 1×2 排针 2.54mm | **SMD PinHeader** | 电极输出（挂 C2 隔直 + D3/D4 OVP）；原螺钉端子改 SMD 排针 |
 
 ## 电源轨
 
@@ -73,7 +74,7 @@
 | L2 / D6 | 22µH / SS26 | 1210 / SMA | buck 储能 / 续流 |
 | C12 / C13 / C14 | 100n / 4.7µF / 22µF | 0603/0805 | 自举 / 输入 / 输出 |
 | U11 | **AMS1117-3.3** | SOT-223 | 5V→3.3V（VDDA）|
-| J4 | 1×2 排针 | PinHeader | 电池输入（1S，正极/地）|
+| J4 | 1×2 排针 | **SMD PinHeader** | 电池输入（1S，正极/地）|
 | **F1** | **0.5A 自恢复保险**（PTC）| 1206 | VBAT 入口（`VBAT_IN`→`VBAT`）|
 | **F2** | **0.1A 自恢复保险** | 1206 | 外部 30V 入口（`VS_IN`→`VS`）|
 | **D7** | **SMAJ5.0A** TVS | SMA | VBAT 入口浪涌/接错钳位 |
@@ -109,7 +110,7 @@
 | C17, C18 | 100p | 0603 · C0G | 反馈/参考腿并联，~31kHz 限带 |
 | C19, C20, C21 | 100n | 0603 | ADC 端 / 参考 / U12 本地去耦 |
 | **U12** | **MCP6002**（双运放）| SOIC-8 | A = 差分放大，B = 1.65V 参考缓冲，吃 VDDA（~0.2mA）|
-| J3 | 1×2 排针 2.54mm | PinHeader | VZ_OUT / GND → 采集侧 ADC（ADS1256 AIN− 接 GND 单端用）|
+| J3 | 1×2 排针 2.54mm | **SMD PinHeader** | VZ_OUT / GND → 采集侧 ADC（ADS1256 AIN− 接 GND 单端用）|
 
 > 感测链 2026-10-29 定案：**去 AMC1351，改板上差分放大**（设计见 `tvns-stim-power-design-2026-10-29.md` §10）。
 > Vout = 0.051·(V_EL1 − V_MID2) + 1.65V，±30V → 0.12…3.18V，双极性一次测完。
