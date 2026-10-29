@@ -10,10 +10,17 @@ LIBFILE = {"Device":"Device.kicad_sym","Transistor_FET":"Transistor_FET.kicad_sy
            "Transistor_BJT":"Transistor_BJT.kicad_sym","Amplifier_Operational":"Amplifier_Operational.kicad_sym",
            "Comparator":"Comparator.kicad_sym","Reference_Voltage":"Reference_Voltage.kicad_sym",
            "Isolator_Analog":"Isolator_Analog.kicad_sym",
+           "Regulator_Switching":"Regulator_Switching.kicad_sym",
+           "Regulator_Linear":"Regulator_Linear.kicad_sym",
+           "tvns_power":"tvns_power.kicad_sym",
            "74xx":"74xx.kicad_sym","Connector_Generic":"Connector_Generic.kicad_sym"}
 
 def _extract(lib, name):
-    txt = open(os.path.join(SYMS, LIBFILE[lib]), encoding="utf-8").read()
+    here = os.path.dirname(os.path.abspath(__file__))
+    p = os.path.join(here, LIBFILE[lib])
+    if not os.path.exists(p):
+        p = os.path.join(SYMS, LIBFILE[lib])
+    txt = open(p, encoding="utf-8").read()
     i = txt.find('(symbol "%s"' % name)
     if i < 0: raise SystemExit("not found %s:%s" % (lib, name))
     d = 0
@@ -123,6 +130,17 @@ COMPS = [
  ("C3","Device","C","100n",C((1,185,60))),("C4","Device","C","100n",C((1,185,105))),
  ("C5","Device","C","100n",C((1,320,60))),("C6","Device","C","100n",C((1,320,105))),
  ("C7","Device","C","100n",C((1,185,150))),("C8","Device","C","100n",C((1,185,180))),
+ # --- power: 1S Li-ion -> 30V boost (TPS61170) ---
+ ("U9","tvns_power","TPS61170","TPS61170",C((1,600,80))),
+ ("L1","Device","L","10uH",C((1,560,60))),
+ ("D5","Device","D_Schottky","SS36",C((1,640,60))),
+ ("R27","Device","R","234k",C((1,640,100))),
+ ("R28","Device","R","10k",C((1,640,120))),
+ ("R29","Device","R","10k",C((1,600,120))),
+ ("C9","Device","C","4.7n",C((1,600,140))),
+ ("C10","Device","C","10u",C((1,540,100))),
+ ("C11","Device","C","22u",C((1,680,80))),
+ ("J4","Connector_Generic","Conn_01x02","BAT",C((1,540,140))),
 ]
 # unit placements for the multi-unit ICs: ref -> [(unit,x,y),...]
 UNITS = {
@@ -146,9 +164,11 @@ BLOCKS = {
  "sense":  ["U8","R25","R26"],
  "io":     ["J1","J3"],
  "decoup": ["C3","C4","C5","C6","C7","C8"],
+ "power":  ["U9","L1","D5","R27","R28","R29","C9","C10","C11","J4"],
 }
 BLOCK_POS = {"bridge":(80,80),"protect":(80,400),"sink":(480,80),"logic":(880,80),
-             "safety":(880,400),"sense":(480,400),"io":(1200,80),"decoup":(1200,300)}
+             "safety":(880,400),"sense":(480,400),"io":(1200,80),"decoup":(1200,300),
+             "power":(480,600)}
 _NC, _DX, _DY = 5, 50, 50
 def relayout():
     out = {}
@@ -182,6 +202,10 @@ FP = {
  "D3":"Diode_SMD:D_SMA","D4":"Diode_SMD:D_SMA",
  "U8":"Package_SO:SOIC-8_7.5x5.85mm_P1.27mm",
  "J3":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+ "U9":"Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
+ "L1":"Inductor_SMD:L_1210_3225Metric",
+ "D5":"Diode_SMD:D_SMA",
+ "J4":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
 }
 def fp_of(ref):
     if ref in FP: return FP[ref]
@@ -190,7 +214,8 @@ def fp_of(ref):
     return ""
 
 NETS = {
- "VS":   [("Q1","3"),("Q2","3"),("R1","1"),("R2","1"),("D1","2"),("D2","2"),("J1","1")],
+ "VS":   [("Q1","3"),("Q2","3"),("R1","1"),("R2","1"),("D1","2"),("D2","2"),("J1","1"),
+          ("U3","5"),("C8","1"),("D5","1"),("C11","1"),("R27","1")],
  "GND":  [("Q5","1"),("Q6","1"),("R5","2"),("R6","2"),("U3","2"),("R9","2"),("R8","2"),
           ("Q8","1"),("R12","2"),("C1","2"),("RV1","3"),("R14","2"),
           ("U1","7"),("U2","7"),("U1","9"),("U1","11"),("U1","13"),
@@ -198,8 +223,13 @@ NETS = {
           ("U6","4"),("U6","5"),("U6","9"),("U6","10"),("U6","12"),("U6","13"),
           ("U4","4"),("U4","5"),("U4","6"),("U7","2"),("R18","2"),
           ("J1","4"),("C3","2"),("C4","2"),("C5","2"),("C6","2"),("C7","2"),("C8","2"),
-          ("R23","2"),("R24","2"),("U8","5"),("J3","3")],
- "+12V": [("U3","5"),("J1","2"),("C8","1")],
+          ("R23","2"),("R24","2"),("U8","5"),("J3","3"),
+          ("C9","2"),("C10","2"),("C11","2"),("R28","2"),("U9","3"),("J4","2")],
+ "VBAT": [("J1","2"),("J4","1"),("U9","6"),("U9","5"),("L1","1"),("C10","1")],
+ "BOOST_SW":   [("L1","2"),("U9","4"),("D5","2")],
+ "BOOST_FB":   [("U9","1"),("R27","2"),("R28","1")],
+ "BOOST_COMP": [("U9","2"),("R29","1")],
+ "BOOST_RC":   [("R29","2"),("C9","1")],
  "+5V":  [("J1","3"),("U1","14"),("U2","14"),("U5","14"),("U6","14"),("U4","8"),
           ("R16","1"),("R19","1"),("R20","1"),("RV1","1"),
           ("C3","1"),("C4","1"),("C5","1"),("C6","1"),("C7","1"),("U8","1")],
