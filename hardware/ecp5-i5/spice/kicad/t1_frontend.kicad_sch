@@ -5795,7 +5795,7 @@
 					)
 				)
 				(symbol "TPS61170_1_1"
-					(pin input line
+					(pin passive line
 						(at 12.7 5.08 180)
 						(length 2.54)
 						(name "FB"
@@ -5813,7 +5813,7 @@
 							)
 						)
 					)
-					(pin power_in line
+					(pin passive line
 						(at 0 -10.16 90)
 						(length 2.54)
 						(name "COMP"
@@ -5831,7 +5831,7 @@
 							)
 						)
 					)
-					(pin input line
+					(pin power_in line
 						(at 12.7 -5.08 180)
 						(length 2.54)
 						(name "GND"
@@ -5849,7 +5849,7 @@
 							)
 						)
 					)
-					(pin input line
+					(pin passive line
 						(at -12.7 0 0)
 						(length 2.54)
 						(name "SW"
@@ -5867,7 +5867,7 @@
 							)
 						)
 					)
-					(pin power_in line
+					(pin input line
 						(at -12.7 5.08 0)
 						(length 2.54)
 						(name "CTRL"
@@ -5885,7 +5885,7 @@
 							)
 						)
 					)
-					(pin output line
+					(pin power_in line
 						(at 12.7 0 180)
 						(length 2.54)
 						(name "VIN"
@@ -6733,6 +6733,634 @@
 									(size 1.27 1.27)
 								)
 							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:Fuse"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "F"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Fuse"
+					(at -1.905 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -1.778 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Fuse"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "fuse"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "*Fuse*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "Fuse_0_1"
+					(rectangle
+						(start -0.762 -2.54)
+						(end 0.762 2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0 2.54) (xy 0 -2.54)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "Fuse_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:D_TVS"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 1.016)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "D"
+					(at 0 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "D_TVS"
+					(at 0 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Bidirectional transient-voltage-suppression diode"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "diode TVS thyrector"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "D_TVS_0_1"
+					(polyline
+						(pts
+							(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 0) (xy -1.27 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "D_TVS_1_1"
+					(pin passive line
+						(at -3.81 0 0)
+						(length 2.54)
+						(name "A1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 3.81 0 180)
+						(length 2.54)
+						(name "A2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "power:PWR_FLAG"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#FLG"
+					(at 0 1.905 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "PWR_FLAG"
+					(at 0 3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Special symbol for telling ERC where power comes from"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "flag power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "PWR_FLAG_0_0"
+					(pin power_out line
+						(at 0 0 90)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "PWR_FLAG_0_1"
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Mechanical:MountingHole"
+				(pin_names
+					(offset 1.016)
+				)
+				(exclude_from_sim no)
+				(in_bom no)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "H"
+					(at 0 5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "MountingHole"
+					(at 0 3.175 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Mounting Hole without connection"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "mounting hole"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "MountingHole*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "MountingHole_0_1"
+					(circle
+						(center 0 0)
+						(radius 1.27)
+						(stroke
+							(width 1.27)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Mechanical:Fiducial"
+				(exclude_from_sim no)
+				(in_bom no)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "FID"
+					(at 0 5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Fiducial"
+					(at 0 3.175 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Fiducial Marker"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "fiducial marker"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "Fiducial*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "Fiducial_0_1"
+					(circle
+						(center 0 0)
+						(radius 1.27)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type background)
 						)
 					)
 				)
@@ -8119,6 +8747,186 @@
 		(property "Datasheet" "~" (at 630 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "TP4") (unit 1))))
 	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 680 760 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000116")
+		(property "Reference" "TP5" (at 680 757.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VZ_OUT" (at 680 762.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 680 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 680 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "TP5") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 480 800 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000117")
+		(property "Reference" "F1" (at 480 797.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "0.5A" (at 480 802.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric" (at 480 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 480 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "F1") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 530 800 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000118")
+		(property "Reference" "F2" (at 530 797.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "0.1A" (at 530 802.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric" (at 530 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 530 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "F2") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 580 800 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000119")
+		(property "Reference" "D7" (at 580 797.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "SMAJ5.0A" (at 580 802.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Diode_SMD:D_SMA" (at 580 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 580 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "D7") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 630 800 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000120")
+		(property "Reference" "#FLG1" (at 630 797.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VS" (at 630 802.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 630 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 630 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "#FLG1") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 680 800 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000121")
+		(property "Reference" "#FLG2" (at 680 797.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "+5V" (at 680 802.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 680 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 680 800 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "#FLG2") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 480 850 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000122")
+		(property "Reference" "#FLG4" (at 480 847.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "VBAT" (at 480 852.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 480 850 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 480 850 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "#FLG4") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 530 850 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000123")
+		(property "Reference" "#FLG5" (at 530 847.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 530 852.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 530 850 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 530 850 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "#FLG5") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 1210 620 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000124")
+		(property "Reference" "H1" (at 1210 617.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "M2.5" (at 1210 622.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1210 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1210 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H1") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 1390 620 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000125")
+		(property "Reference" "H2" (at 1390 617.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "M2.5" (at 1390 622.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1390 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1390 620 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H2") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 1210 760 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000126")
+		(property "Reference" "H3" (at 1210 757.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "M2.5" (at 1210 762.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1210 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1210 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H3") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 1390 760 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000127")
+		(property "Reference" "H4" (at 1390 757.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "M2.5" (at 1390 762.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "MountingHole:MountingHole_2.6mm_M2.5" (at 1390 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1390 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "H4") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 1300 590 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000128")
+		(property "Reference" "FID1" (at 1300 587.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "FID" (at 1300 592.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm" (at 1300 590 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1300 590 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "FID1") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 1210 690 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000129")
+		(property "Reference" "FID2" (at 1210 687.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "FID" (at 1210 692.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm" (at 1210 690 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1210 690 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "FID2") (unit 1))))
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 1390 690 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "00000000-0000-0000-0000-000000000130")
+		(property "Reference" "FID3" (at 1390 687.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "FID" (at 1390 692.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm" (at 1390 690 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 1390 690 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "FID3") (unit 1))))
+	)
 	(label "VS"
 		(at 132.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
@@ -8150,1284 +8958,1339 @@
 		(uuid "00000000-0000-0000-0000-000000700006")
 	)
 	(label "VS"
-		(at 1194.92 72.38 0)
+		(at 477.46 87.62 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700007")
 	)
 	(label "VS"
-		(at 477.46 87.62 0)
+		(at 1200.0 346.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700008")
 	)
 	(label "VS"
-		(at 1200.0 346.19 0)
+		(at 576.19 600.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700009")
 	)
 	(label "VS"
-		(at 576.19 600.0 0)
+		(at 630.0 646.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700010")
 	)
 	(label "VS"
-		(at 630.0 646.19 0)
+		(at 630.0 596.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700011")
 	)
 	(label "VS"
-		(at 630.0 596.19 0)
+		(at 467.3 694.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700012")
 	)
 	(label "VS"
-		(at 467.3 694.92 0)
+		(at 467.3 700.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700013")
 	)
 	(label "VS"
-		(at 467.3 700.0 0)
+		(at 680.0 696.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700014")
 	)
 	(label "VS"
-		(at 680.0 696.19 0)
+		(at 680.0 746.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700015")
 	)
 	(label "VS"
-		(at 680.0 746.19 0)
+		(at 480.0 760.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700016")
 	)
 	(label "VS"
-		(at 480.0 760.0 0)
+		(at 530.0 803.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700017")
 	)
-	(label "GND"
-		(at 82.54 85.08 0)
+	(label "VS"
+		(at 630.0 800.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700018")
 	)
 	(label "GND"
-		(at 232.54 85.08 0)
+		(at 530.0 850.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700019")
 	)
 	(label "GND"
-		(at 180.0 133.81 0)
+		(at 583.81 800.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700020")
 	)
 	(label "GND"
-		(at 130.0 183.81 0)
+		(at 82.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700021")
 	)
 	(label "GND"
-		(at 477.46 72.38 0)
+		(at 232.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700022")
 	)
 	(label "GND"
-		(at 680.0 83.81 0)
+		(at 180.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700023")
 	)
 	(label "GND"
-		(at 530.0 133.81 0)
+		(at 130.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700024")
 	)
 	(label "GND"
-		(at 582.54 85.08 0)
+		(at 477.46 72.38 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700025")
 	)
 	(label "GND"
-		(at 680.0 133.81 0)
+		(at 680.0 83.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700026")
 	)
 	(label "GND"
-		(at 480.0 183.81 0)
+		(at 530.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700027")
 	)
 	(label "GND"
-		(at 530.0 183.81 0)
+		(at 582.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700028")
 	)
 	(label "GND"
-		(at 630.0 183.81 0)
+		(at 680.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700029")
 	)
 	(label "GND"
-		(at 880.0 177.7 0)
+		(at 480.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700030")
 	)
 	(label "GND"
-		(at 880.0 227.7 0)
+		(at 530.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700031")
 	)
 	(label "GND"
-		(at 1022.38 130.0 0)
+		(at 630.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700032")
 	)
 	(label "GND"
-		(at 1072.38 130.0 0)
+		(at 880.0 177.7 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700033")
 	)
 	(label "GND"
-		(at 1122.38 130.0 0)
+		(at 880.0 227.7 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700034")
 	)
 	(label "GND"
-		(at 880.0 497.7 0)
+		(at 1022.38 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700035")
 	)
 	(label "GND"
-		(at 880.0 547.7 0)
+		(at 1072.38 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700036")
 	)
 	(label "GND"
-		(at 972.38 447.46 0)
+		(at 1122.38 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700037")
 	)
 	(label "GND"
-		(at 972.38 452.54 0)
+		(at 880.0 497.7 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700038")
 	)
 	(label "GND"
-		(at 1022.38 447.46 0)
+		(at 880.0 547.7 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700039")
 	)
 	(label "GND"
-		(at 1022.38 452.54 0)
+		(at 972.38 447.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700040")
 	)
 	(label "GND"
-		(at 922.38 497.46 0)
+		(at 972.38 452.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700041")
 	)
 	(label "GND"
-		(at 922.38 502.54 0)
+		(at 1022.38 447.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700042")
 	)
 	(label "GND"
-		(at 972.38 497.46 0)
+		(at 1022.38 452.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700043")
 	)
 	(label "GND"
-		(at 972.38 502.54 0)
+		(at 922.38 497.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700044")
 	)
 	(label "GND"
-		(at 1022.38 497.46 0)
+		(at 922.38 502.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700045")
 	)
 	(label "GND"
-		(at 1022.38 502.54 0)
+		(at 972.38 497.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700046")
 	)
 	(label "GND"
-		(at 877.46 442.62 0)
+		(at 972.38 502.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700047")
 	)
 	(label "GND"
-		(at 922.38 397.46 0)
+		(at 1022.38 497.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700048")
 	)
 	(label "GND"
-		(at 922.38 402.54 0)
+		(at 1022.38 502.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700049")
 	)
 	(label "GND"
-		(at 1077.46 500.0 0)
+		(at 877.46 442.62 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700050")
 	)
 	(label "GND"
-		(at 980.0 553.81 0)
+		(at 922.38 397.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700051")
 	)
 	(label "GND"
-		(at 1194.92 80.0 0)
+		(at 922.38 402.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700052")
 	)
 	(label "GND"
-		(at 1200.0 303.81 0)
+		(at 1077.46 500.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700053")
 	)
 	(label "GND"
-		(at 1250.0 303.81 0)
+		(at 980.0 553.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700054")
 	)
 	(label "GND"
-		(at 1300.0 303.81 0)
+		(at 1194.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700055")
 	)
 	(label "GND"
-		(at 1350.0 303.81 0)
+		(at 1200.0 303.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700056")
 	)
 	(label "GND"
-		(at 1400.0 303.81 0)
+		(at 1250.0 303.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700057")
 	)
 	(label "GND"
-		(at 1200.0 353.81 0)
+		(at 1300.0 303.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700058")
 	)
 	(label "GND"
-		(at 80.0 233.81 0)
+		(at 1350.0 303.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700059")
 	)
 	(label "GND"
-		(at 180.0 233.81 0)
+		(at 1400.0 303.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700060")
 	)
 	(label "GND"
-		(at 477.46 442.62 0)
+		(at 1200.0 353.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700061")
 	)
 	(label "GND"
-		(at 580.0 453.81 0)
+		(at 80.0 233.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700062")
 	)
 	(label "GND"
-		(at 530.0 503.81 0)
+		(at 180.0 233.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700063")
 	)
 	(label "GND"
-		(at 580.0 503.81 0)
+		(at 477.46 442.62 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700064")
 	)
 	(label "GND"
-		(at 630.0 503.81 0)
+		(at 580.0 453.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700065")
 	)
 	(label "GND"
-		(at 1244.92 82.54 0)
+		(at 530.0 503.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700066")
 	)
 	(label "GND"
-		(at 530.0 653.81 0)
+		(at 580.0 503.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700067")
 	)
 	(label "GND"
-		(at 580.0 653.81 0)
+		(at 630.0 503.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700068")
 	)
 	(label "GND"
-		(at 630.0 653.81 0)
+		(at 1244.92 82.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700069")
 	)
 	(label "GND"
-		(at 680.0 603.81 0)
+		(at 530.0 653.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700070")
 	)
 	(label "GND"
-		(at 492.7 605.08 0)
+		(at 580.0 653.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700071")
 	)
 	(label "GND"
-		(at 674.92 652.54 0)
+		(at 630.0 653.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700072")
 	)
 	(label "GND"
-		(at 480.0 710.16 0)
+		(at 680.0 603.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700073")
 	)
 	(label "GND"
-		(at 680.0 703.81 0)
+		(at 492.7 605.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700074")
 	)
 	(label "GND"
-		(at 480.0 753.81 0)
+		(at 674.92 652.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700075")
 	)
 	(label "GND"
-		(at 583.81 700.0 0)
+		(at 480.0 710.16 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700076")
 	)
 	(label "GND"
-		(at 530.0 757.62 0)
+		(at 680.0 703.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700077")
 	)
 	(label "GND"
-		(at 580.0 753.81 0)
+		(at 480.0 753.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700078")
 	)
 	(label "GND"
-		(at 630.0 753.81 0)
+		(at 583.81 700.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700079")
 	)
 	(label "GND"
-		(at 680.0 753.81 0)
+		(at 530.0 757.62 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700080")
 	)
-	(label "VBAT"
-		(at 1194.92 74.92 0)
+	(label "GND"
+		(at 580.0 753.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700081")
 	)
-	(label "VBAT"
-		(at 674.92 650.0 0)
+	(label "GND"
+		(at 630.0 753.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700082")
 	)
-	(label "VBAT"
-		(at 492.7 600.0 0)
+	(label "GND"
+		(at 680.0 753.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700083")
 	)
 	(label "VBAT"
-		(at 467.3 594.92 0)
+		(at 480.0 803.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700084")
 	)
 	(label "VBAT"
-		(at 530.0 596.19 0)
+		(at 492.7 600.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700085")
 	)
 	(label "VBAT"
-		(at 580.0 646.19 0)
+		(at 467.3 594.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700086")
 	)
 	(label "VBAT"
-		(at 630.0 760.0 0)
+		(at 530.0 596.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
 		(uuid "00000000-0000-0000-0000-000000700087")
+	)
+	(label "VBAT"
+		(at 580.0 646.19 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700088")
+	)
+	(label "VBAT"
+		(at 630.0 760.0 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700089")
+	)
+	(label "VBAT"
+		(at 480.0 850.0 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700090")
+	)
+	(label "VBAT_IN"
+		(at 1194.92 74.92 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700091")
+	)
+	(label "VBAT_IN"
+		(at 674.92 650.0 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700092")
+	)
+	(label "VBAT_IN"
+		(at 480.0 796.19 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700093")
+	)
+	(label "VBAT_IN"
+		(at 576.19 800.0 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700094")
+	)
+	(label "VS_IN"
+		(at 1194.92 72.38 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700095")
+	)
+	(label "VS_IN"
+		(at 530.0 796.19 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700096")
 	)
 	(label "BOOST_SW"
 		(at 530.0 603.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700088")
+		(uuid "00000000-0000-0000-0000-000000700097")
 	)
 	(label "BOOST_SW"
 		(at 467.3 600.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700089")
+		(uuid "00000000-0000-0000-0000-000000700098")
 	)
 	(label "BOOST_SW"
 		(at 583.81 600.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700090")
+		(uuid "00000000-0000-0000-0000-000000700099")
 	)
 	(label "BOOST_FB"
 		(at 492.7 594.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700091")
+		(uuid "00000000-0000-0000-0000-000000700100")
 	)
 	(label "BOOST_FB"
 		(at 630.0 603.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700092")
+		(uuid "00000000-0000-0000-0000-000000700101")
 	)
 	(label "BOOST_FB"
 		(at 680.0 596.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700093")
+		(uuid "00000000-0000-0000-0000-000000700102")
 	)
 	(label "BOOST_COMP"
 		(at 480.0 610.16 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700094")
+		(uuid "00000000-0000-0000-0000-000000700103")
 	)
 	(label "BOOST_COMP"
 		(at 480.0 646.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700095")
+		(uuid "00000000-0000-0000-0000-000000700104")
 	)
 	(label "BOOST_RC"
 		(at 480.0 653.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700096")
+		(uuid "00000000-0000-0000-0000-000000700105")
 	)
 	(label "BOOST_RC"
 		(at 530.0 646.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700097")
+		(uuid "00000000-0000-0000-0000-000000700106")
 	)
 	(label "BUCK_SW"
 		(at 492.7 700.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700098")
+		(uuid "00000000-0000-0000-0000-000000700107")
 	)
 	(label "BUCK_SW"
 		(at 530.0 696.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700099")
+		(uuid "00000000-0000-0000-0000-000000700108")
 	)
 	(label "BUCK_SW"
 		(at 576.19 700.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700100")
+		(uuid "00000000-0000-0000-0000-000000700109")
 	)
 	(label "BUCK_SW"
 		(at 630.0 703.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700101")
+		(uuid "00000000-0000-0000-0000-000000700110")
 	)
 	(label "BUCK_CB"
 		(at 492.7 694.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700102")
+		(uuid "00000000-0000-0000-0000-000000700111")
 	)
 	(label "BUCK_CB"
 		(at 630.0 696.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700103")
+		(uuid "00000000-0000-0000-0000-000000700112")
 	)
 	(label "+5V"
 		(at 1194.92 77.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700104")
+		(uuid "00000000-0000-0000-0000-000000700113")
 	)
 	(label "+5V"
 		(at 880.0 152.3 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700105")
+		(uuid "00000000-0000-0000-0000-000000700114")
 	)
 	(label "+5V"
 		(at 880.0 202.3 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700106")
+		(uuid "00000000-0000-0000-0000-000000700115")
 	)
 	(label "+5V"
 		(at 880.0 472.3 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700107")
+		(uuid "00000000-0000-0000-0000-000000700116")
 	)
 	(label "+5V"
 		(at 880.0 522.3 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700108")
+		(uuid "00000000-0000-0000-0000-000000700117")
 	)
 	(label "+5V"
 		(at 877.46 427.38 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700109")
+		(uuid "00000000-0000-0000-0000-000000700118")
 	)
 	(label "+5V"
 		(at 880.0 546.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700110")
+		(uuid "00000000-0000-0000-0000-000000700119")
 	)
 	(label "+5V"
 		(at 1030.0 546.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700111")
+		(uuid "00000000-0000-0000-0000-000000700120")
 	)
 	(label "+5V"
 		(at 1080.0 546.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700112")
+		(uuid "00000000-0000-0000-0000-000000700121")
 	)
 	(label "+5V"
 		(at 530.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700113")
+		(uuid "00000000-0000-0000-0000-000000700122")
 	)
 	(label "+5V"
 		(at 1200.0 296.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700114")
+		(uuid "00000000-0000-0000-0000-000000700123")
 	)
 	(label "+5V"
 		(at 1250.0 296.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700115")
+		(uuid "00000000-0000-0000-0000-000000700124")
 	)
 	(label "+5V"
 		(at 1300.0 296.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700116")
+		(uuid "00000000-0000-0000-0000-000000700125")
 	)
 	(label "+5V"
 		(at 1350.0 296.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700117")
+		(uuid "00000000-0000-0000-0000-000000700126")
 	)
 	(label "+5V"
 		(at 1400.0 296.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700118")
+		(uuid "00000000-0000-0000-0000-000000700127")
+	)
+	(label "+5V"
+		(at 680.0 800.0 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700128")
 	)
 	(label "+5V"
 		(at 530.0 703.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700119")
+		(uuid "00000000-0000-0000-0000-000000700129")
 	)
 	(label "+5V"
 		(at 492.7 705.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700120")
+		(uuid "00000000-0000-0000-0000-000000700130")
 	)
 	(label "+5V"
 		(at 480.0 746.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700121")
+		(uuid "00000000-0000-0000-0000-000000700131")
 	)
 	(label "+5V"
 		(at 522.38 750.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700122")
+		(uuid "00000000-0000-0000-0000-000000700132")
 	)
 	(label "+5V"
 		(at 580.0 746.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700123")
+		(uuid "00000000-0000-0000-0000-000000700133")
 	)
 	(label "+5V"
 		(at 530.0 760.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700124")
+		(uuid "00000000-0000-0000-0000-000000700134")
 	)
 	(label "VDDA"
 		(at 580.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700125")
+		(uuid "00000000-0000-0000-0000-000000700135")
 	)
 	(label "VDDA"
 		(at 537.62 750.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700126")
+		(uuid "00000000-0000-0000-0000-000000700136")
 	)
 	(label "VDDA"
 		(at 630.0 746.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700127")
+		(uuid "00000000-0000-0000-0000-000000700137")
 	)
 	(label "VDDA"
 		(at 580.0 760.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700128")
+		(uuid "00000000-0000-0000-0000-000000700138")
 	)
 	(label "VDDA"
 		(at 477.46 427.38 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700129")
+		(uuid "00000000-0000-0000-0000-000000700139")
 	)
 	(label "VDDA"
 		(at 530.0 446.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700130")
+		(uuid "00000000-0000-0000-0000-000000700140")
 	)
 	(label "VDDA"
 		(at 630.0 496.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700131")
+		(uuid "00000000-0000-0000-0000-000000700141")
 	)
 	(label "A1"
 		(at 987.62 180.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700132")
+		(uuid "00000000-0000-0000-0000-000000700142")
 	)
 	(label "A1"
 		(at 130.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700133")
+		(uuid "00000000-0000-0000-0000-000000700143")
 	)
 	(label "A1"
 		(at 280.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700134")
+		(uuid "00000000-0000-0000-0000-000000700144")
 	)
 	(label "A2"
 		(at 1037.62 180.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700135")
+		(uuid "00000000-0000-0000-0000-000000700145")
 	)
 	(label "A2"
 		(at 80.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700136")
+		(uuid "00000000-0000-0000-0000-000000700146")
 	)
 	(label "A2"
 		(at 130.0 226.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700137")
+		(uuid "00000000-0000-0000-0000-000000700147")
 	)
 	(label "LG1"
 		(at 130.0 233.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700138")
+		(uuid "00000000-0000-0000-0000-000000700148")
 	)
 	(label "LG1"
 		(at 174.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700139")
+		(uuid "00000000-0000-0000-0000-000000700149")
 	)
 	(label "LG1"
 		(at 80.0 226.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700140")
+		(uuid "00000000-0000-0000-0000-000000700150")
 	)
 	(label "LG2"
 		(at 280.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700141")
+		(uuid "00000000-0000-0000-0000-000000700151")
 	)
 	(label "LG2"
 		(at 74.92 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700142")
+		(uuid "00000000-0000-0000-0000-000000700152")
 	)
 	(label "LG2"
 		(at 180.0 226.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700143")
+		(uuid "00000000-0000-0000-0000-000000700153")
 	)
 	(label "G1"
 		(at 124.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700144")
+		(uuid "00000000-0000-0000-0000-000000700154")
 	)
 	(label "G1"
 		(at 230.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700145")
+		(uuid "00000000-0000-0000-0000-000000700155")
 	)
 	(label "G1"
 		(at 276.19 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700146")
+		(uuid "00000000-0000-0000-0000-000000700156")
 	)
 	(label "G1"
 		(at 82.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700147")
+		(uuid "00000000-0000-0000-0000-000000700157")
 	)
 	(label "G2"
 		(at 274.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700148")
+		(uuid "00000000-0000-0000-0000-000000700158")
 	)
 	(label "G2"
 		(at 180.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700149")
+		(uuid "00000000-0000-0000-0000-000000700159")
 	)
 	(label "G2"
 		(at 226.19 180.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700150")
+		(uuid "00000000-0000-0000-0000-000000700160")
 	)
 	(label "G2"
 		(at 232.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700151")
+		(uuid "00000000-0000-0000-0000-000000700161")
 	)
 	(label "MID1"
 		(at 132.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700152")
+		(uuid "00000000-0000-0000-0000-000000700162")
 	)
 	(label "MID1"
 		(at 182.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700153")
+		(uuid "00000000-0000-0000-0000-000000700163")
 	)
 	(label "MID1"
 		(at 80.0 396.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700154")
+		(uuid "00000000-0000-0000-0000-000000700164")
 	)
 	(label "MID2"
 		(at 282.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700155")
+		(uuid "00000000-0000-0000-0000-000000700165")
 	)
 	(label "MID2"
 		(at 82.54 124.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700156")
+		(uuid "00000000-0000-0000-0000-000000700166")
 	)
 	(label "MID2"
 		(at 133.81 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700157")
+		(uuid "00000000-0000-0000-0000-000000700167")
 	)
 	(label "MID2"
 		(at 183.81 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700158")
+		(uuid "00000000-0000-0000-0000-000000700168")
 	)
 	(label "MID2"
 		(at 224.92 402.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700159")
+		(uuid "00000000-0000-0000-0000-000000700169")
 	)
 	(label "MID2"
 		(at 680.0 396.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700160")
+		(uuid "00000000-0000-0000-0000-000000700170")
 	)
 	(label "B"
 		(at 182.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700161")
+		(uuid "00000000-0000-0000-0000-000000700171")
 	)
 	(label "B"
 		(at 82.54 135.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700162")
+		(uuid "00000000-0000-0000-0000-000000700172")
 	)
 	(label "B"
 		(at 532.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700163")
+		(uuid "00000000-0000-0000-0000-000000700173")
 	)
 	(label "S"
 		(at 532.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700164")
+		(uuid "00000000-0000-0000-0000-000000700174")
 	)
 	(label "S"
 		(at 680.0 76.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700165")
+		(uuid "00000000-0000-0000-0000-000000700175")
 	)
 	(label "S"
 		(at 472.38 82.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700166")
+		(uuid "00000000-0000-0000-0000-000000700176")
 	)
 	(label "S"
 		(at 632.54 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700167")
+		(uuid "00000000-0000-0000-0000-000000700177")
 	)
 	(label "S"
 		(at 872.38 397.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700168")
+		(uuid "00000000-0000-0000-0000-000000700178")
 	)
 	(label "QG"
 		(at 524.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700169")
+		(uuid "00000000-0000-0000-0000-000000700179")
 	)
 	(label "QG"
 		(at 480.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700170")
+		(uuid "00000000-0000-0000-0000-000000700180")
 	)
 	(label "QG"
 		(at 530.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700171")
+		(uuid "00000000-0000-0000-0000-000000700181")
 	)
 	(label "OUT"
 		(at 487.62 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700172")
+		(uuid "00000000-0000-0000-0000-000000700182")
 	)
 	(label "OUT"
 		(at 480.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700173")
+		(uuid "00000000-0000-0000-0000-000000700183")
 	)
 	(label "INP"
 		(at 472.38 77.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700174")
+		(uuid "00000000-0000-0000-0000-000000700184")
 	)
 	(label "INP"
 		(at 582.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700175")
+		(uuid "00000000-0000-0000-0000-000000700185")
 	)
 	(label "INP"
 		(at 680.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700176")
+		(uuid "00000000-0000-0000-0000-000000700186")
 	)
 	(label "INP"
 		(at 480.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700177")
+		(uuid "00000000-0000-0000-0000-000000700187")
 	)
 	(label "LH1B"
 		(at 130.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700178")
+		(uuid "00000000-0000-0000-0000-000000700188")
 	)
 	(label "LH1B"
 		(at 74.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700179")
+		(uuid "00000000-0000-0000-0000-000000700189")
 	)
 	(label "LH1B"
 		(at 180.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700180")
+		(uuid "00000000-0000-0000-0000-000000700190")
 	)
 	(label "LH2B"
 		(at 80.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700181")
+		(uuid "00000000-0000-0000-0000-000000700191")
 	)
 	(label "LH2B"
 		(at 224.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700182")
+		(uuid "00000000-0000-0000-0000-000000700192")
 	)
 	(label "LH2B"
 		(at 130.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700183")
+		(uuid "00000000-0000-0000-0000-000000700193")
 	)
 	(label "ENB"
 		(at 630.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700184")
+		(uuid "00000000-0000-0000-0000-000000700194")
 	)
 	(label "ENB"
 		(at 624.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700185")
+		(uuid "00000000-0000-0000-0000-000000700195")
 	)
 	(label "ENB"
 		(at 987.62 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700186")
+		(uuid "00000000-0000-0000-0000-000000700196")
 	)
 	(label "QDB"
 		(at 574.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700187")
+		(uuid "00000000-0000-0000-0000-000000700197")
 	)
 	(label "QDB"
 		(at 630.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700188")
+		(uuid "00000000-0000-0000-0000-000000700198")
 	)
 	(label "QDB"
 		(at 680.0 126.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700189")
+		(uuid "00000000-0000-0000-0000-000000700199")
 	)
 	(label "VN"
 		(at 533.81 180.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700190")
+		(uuid "00000000-0000-0000-0000-000000700200")
 	)
 	(label "VN"
 		(at 580.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700191")
+		(uuid "00000000-0000-0000-0000-000000700201")
 	)
 	(label "VN2"
 		(at 580.0 183.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700192")
+		(uuid "00000000-0000-0000-0000-000000700202")
 	)
 	(label "VN2"
 		(at 630.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700193")
+		(uuid "00000000-0000-0000-0000-000000700203")
 	)
 	(label "VN2"
 		(at 680.0 176.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700194")
+		(uuid "00000000-0000-0000-0000-000000700204")
 	)
 	(label "EL1"
 		(at 80.0 403.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700195")
+		(uuid "00000000-0000-0000-0000-000000700205")
 	)
 	(label "EL1"
 		(at 126.19 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700196")
+		(uuid "00000000-0000-0000-0000-000000700206")
 	)
 	(label "EL1"
 		(at 176.19 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700197")
+		(uuid "00000000-0000-0000-0000-000000700207")
 	)
 	(label "EL1"
 		(at 224.92 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700198")
+		(uuid "00000000-0000-0000-0000-000000700208")
 	)
 	(label "EL1"
 		(at 580.0 396.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700199")
+		(uuid "00000000-0000-0000-0000-000000700209")
 	)
 	(label "AWD"
 		(at 580.0 133.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700200")
+		(uuid "00000000-0000-0000-0000-000000700210")
 	)
 	(label "AWD"
 		(at 632.54 74.92 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700201")
+		(uuid "00000000-0000-0000-0000-000000700211")
 	)
 	(label "VZP"
 		(at 580.0 403.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700202")
+		(uuid "00000000-0000-0000-0000-000000700212")
 	)
 	(label "VZP"
 		(at 630.0 396.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700203")
+		(uuid "00000000-0000-0000-0000-000000700213")
 	)
 	(label "VZP"
 		(at 472.38 402.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700204")
+		(uuid "00000000-0000-0000-0000-000000700214")
 	)
 	(label "VZP"
 		(at 680.0 446.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700205")
+		(uuid "00000000-0000-0000-0000-000000700215")
 	)
 	(label "VZN"
 		(at 680.0 403.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700206")
+		(uuid "00000000-0000-0000-0000-000000700216")
 	)
 	(label "VZN"
 		(at 480.0 446.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700207")
+		(uuid "00000000-0000-0000-0000-000000700217")
 	)
 	(label "VZN"
 		(at 472.38 397.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700208")
+		(uuid "00000000-0000-0000-0000-000000700218")
 	)
 	(label "VZN"
 		(at 480.0 496.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700209")
+		(uuid "00000000-0000-0000-0000-000000700219")
 	)
 	(label "VZ_OUT"
 		(at 487.62 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700210")
+		(uuid "00000000-0000-0000-0000-000000700220")
 	)
 	(label "VZ_OUT"
 		(at 630.0 403.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700211")
+		(uuid "00000000-0000-0000-0000-000000700221")
 	)
 	(label "VZ_OUT"
 		(at 680.0 453.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700212")
+		(uuid "00000000-0000-0000-0000-000000700222")
 	)
 	(label "VZ_OUT"
 		(at 630.0 446.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700213")
+		(uuid "00000000-0000-0000-0000-000000700223")
 	)
 	(label "VREF"
 		(at 530.0 453.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700214")
+		(uuid "00000000-0000-0000-0000-000000700224")
 	)
 	(label "VREF"
 		(at 580.0 446.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700215")
+		(uuid "00000000-0000-0000-0000-000000700225")
 	)
 	(label "VREF"
 		(at 522.38 397.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700216")
+		(uuid "00000000-0000-0000-0000-000000700226")
 	)
 	(label "VREF"
 		(at 580.0 496.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700217")
+		(uuid "00000000-0000-0000-0000-000000700227")
 	)
 	(label "VREF_B"
 		(at 522.38 402.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700218")
+		(uuid "00000000-0000-0000-0000-000000700228")
 	)
 	(label "VREF_B"
 		(at 537.62 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700219")
+		(uuid "00000000-0000-0000-0000-000000700229")
 	)
 	(label "VREF_B"
 		(at 480.0 453.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700220")
+		(uuid "00000000-0000-0000-0000-000000700230")
 	)
 	(label "VREF_B"
 		(at 480.0 503.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700221")
+		(uuid "00000000-0000-0000-0000-000000700231")
 	)
 	(label "ADC_IN"
 		(at 630.0 453.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700222")
+		(uuid "00000000-0000-0000-0000-000000700232")
 	)
 	(label "ADC_IN"
 		(at 530.0 496.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700223")
+		(uuid "00000000-0000-0000-0000-000000700233")
 	)
 	(label "ADC_IN"
 		(at 1244.92 80.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700224")
+		(uuid "00000000-0000-0000-0000-000000700234")
+	)
+	(label "ADC_IN"
+		(at 680.0 760.0 0)
+		(effects (font (size 1.0 1.0)) (justify left bottom))
+		(uuid "00000000-0000-0000-0000-000000700235")
 	)
 	(label "IN1"
 		(at 1194.92 82.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700225")
+		(uuid "00000000-0000-0000-0000-000000700236")
 	)
 	(label "IN1"
 		(at 872.38 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700226")
+		(uuid "00000000-0000-0000-0000-000000700237")
 	)
 	(label "IN1"
 		(at 872.38 182.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700227")
+		(uuid "00000000-0000-0000-0000-000000700238")
 	)
 	(label "IN2"
 		(at 1194.92 85.08 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700228")
+		(uuid "00000000-0000-0000-0000-000000700239")
 	)
 	(label "IN2"
 		(at 922.38 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700229")
+		(uuid "00000000-0000-0000-0000-000000700240")
 	)
 	(label "IN2"
 		(at 922.38 182.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700230")
+		(uuid "00000000-0000-0000-0000-000000700241")
 	)
 	(label "IN1B"
 		(at 887.62 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700231")
+		(uuid "00000000-0000-0000-0000-000000700242")
 	)
 	(label "IN1B"
 		(at 1022.38 182.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700232")
+		(uuid "00000000-0000-0000-0000-000000700243")
 	)
 	(label "IN2B"
 		(at 937.62 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700233")
+		(uuid "00000000-0000-0000-0000-000000700244")
 	)
 	(label "IN2B"
 		(at 972.38 182.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700234")
+		(uuid "00000000-0000-0000-0000-000000700245")
 	)
 	(label "N1"
 		(at 887.62 180.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700235")
+		(uuid "00000000-0000-0000-0000-000000700246")
 	)
 	(label "N1"
 		(at 972.38 177.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700236")
+		(uuid "00000000-0000-0000-0000-000000700247")
 	)
 	(label "N2"
 		(at 937.62 180.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700237")
+		(uuid "00000000-0000-0000-0000-000000700248")
 	)
 	(label "N2"
 		(at 1022.38 177.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700238")
+		(uuid "00000000-0000-0000-0000-000000700249")
 	)
 	(label "EN_MCU"
 		(at 1194.92 87.62 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700239")
+		(uuid "00000000-0000-0000-0000-000000700250")
 	)
 	(label "EN_MCU"
 		(at 872.38 497.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700240")
+		(uuid "00000000-0000-0000-0000-000000700251")
 	)
 	(label "EN_SAFE"
 		(at 887.62 450.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700241")
+		(uuid "00000000-0000-0000-0000-000000700252")
 	)
 	(label "EN_SAFE"
 		(at 922.38 447.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700242")
+		(uuid "00000000-0000-0000-0000-000000700253")
 	)
 	(label "EN_SAFE"
 		(at 872.38 502.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700243")
+		(uuid "00000000-0000-0000-0000-000000700254")
 	)
 	(label "EN_OUT"
 		(at 887.62 500.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700244")
+		(uuid "00000000-0000-0000-0000-000000700255")
 	)
 	(label "EN_OUT"
 		(at 972.38 130.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700245")
+		(uuid "00000000-0000-0000-0000-000000700256")
 	)
 	(label "EN_OUT"
 		(at 872.38 177.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700246")
+		(uuid "00000000-0000-0000-0000-000000700257")
 	)
 	(label "EN_OUT"
 		(at 922.38 177.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700247")
+		(uuid "00000000-0000-0000-0000-000000700258")
 	)
 	(label "TRIP_CMP"
 		(at 887.62 400.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700248")
+		(uuid "00000000-0000-0000-0000-000000700259")
 	)
 	(label "TRIP_CMP"
 		(at 880.0 553.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700249")
+		(uuid "00000000-0000-0000-0000-000000700260")
 	)
 	(label "TRIP_CMP"
 		(at 872.38 447.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700250")
+		(uuid "00000000-0000-0000-0000-000000700261")
 	)
 	(label "QLB"
 		(at 937.62 450.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700251")
+		(uuid "00000000-0000-0000-0000-000000700262")
 	)
 	(label "QLB"
 		(at 872.38 452.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700252")
+		(uuid "00000000-0000-0000-0000-000000700263")
 	)
 	(label "TRIP_RST"
 		(at 922.38 452.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700253")
+		(uuid "00000000-0000-0000-0000-000000700264")
 	)
 	(label "TRIP_RST"
 		(at 1194.92 90.16 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700254")
+		(uuid "00000000-0000-0000-0000-000000700265")
 	)
 	(label "TRIP_RST"
 		(at 1080.0 553.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700255")
+		(uuid "00000000-0000-0000-0000-000000700266")
 	)
 	(label "VREF60"
 		(at 872.38 402.54 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700256")
+		(uuid "00000000-0000-0000-0000-000000700267")
 	)
 	(label "VREF60"
 		(at 930.0 553.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700257")
+		(uuid "00000000-0000-0000-0000-000000700268")
 	)
 	(label "VREF60"
 		(at 980.0 546.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700258")
+		(uuid "00000000-0000-0000-0000-000000700269")
 	)
 	(label "TL_K"
 		(at 1080.0 497.46 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700259")
+		(uuid "00000000-0000-0000-0000-000000700270")
 	)
 	(label "TL_K"
 		(at 1082.54 500.0 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700260")
+		(uuid "00000000-0000-0000-0000-000000700271")
 	)
 	(label "TL_K"
 		(at 1030.0 553.81 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700261")
+		(uuid "00000000-0000-0000-0000-000000700272")
 	)
 	(label "TL_K"
 		(at 930.0 546.19 0)
 		(effects (font (size 1.0 1.0)) (justify left bottom))
-		(uuid "00000000-0000-0000-0000-000000700262")
+		(uuid "00000000-0000-0000-0000-000000700273")
 	)
 	(sheet_instances
 		(path "/" (page "1"))

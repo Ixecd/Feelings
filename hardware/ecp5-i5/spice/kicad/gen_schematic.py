@@ -13,7 +13,8 @@ LIBFILE = {"Device":"Device.kicad_sym","Transistor_FET":"Transistor_FET.kicad_sy
            "Regulator_Linear":"Regulator_Linear.kicad_sym",
            "tvns_power":"tvns_power.kicad_sym",
            "74xx":"74xx.kicad_sym","Connector_Generic":"Connector_Generic.kicad_sym",
-           "Connector":"Connector.kicad_sym"}
+           "Connector":"Connector.kicad_sym",
+           "power":"power.kicad_sym","Mechanical":"Mechanical.kicad_sym"}
 
 def _extract(lib, name):
     here = os.path.dirname(os.path.abspath(__file__))
@@ -163,6 +164,15 @@ COMPS = [
  ("TP2","Connector","TestPoint","+5V",C((1,570,220))),
  ("TP3","Connector","TestPoint","VDDA",C((1,620,220))),
  ("TP4","Connector","TestPoint","VBAT",C((1,670,220))),
+ ("TP5","Connector","TestPoint","VZ_OUT",C((1,720,220))),
+ # --- bench input protection: polyfuse + TVS (VS / VBAT) ---
+ ("F1","Device","Fuse","0.5A",C((1,520,60))),("F2","Device","Fuse","0.1A",C((1,520,90))),
+ ("D7","Device","D_TVS","SMAJ5.0A",C((1,520,120))),
+ # --- ERC power flags (no BOM / no board) ---
+ ("#FLG1","power","PWR_FLAG","VS",C((1,760,60))),
+ ("#FLG2","power","PWR_FLAG","+5V",C((1,760,90))),
+ ("#FLG4","power","PWR_FLAG","VBAT",C((1,760,150))),
+ ("#FLG5","power","PWR_FLAG","GND",C((1,760,180))),
 ]
 # unit placements for the multi-unit ICs: ref -> [(unit,x,y),...]
 UNITS = {
@@ -189,8 +199,9 @@ BLOCKS = {
  "io":     ["J1","J3"],
  "decoup": ["C3","C4","C5","C6","C7","C8"],
  "power":  ["U9","L1","D5","R27","R28","R29","C9","C10","C11","J4",
-            "U10","L2","D6","C12","C13","C14","U11","C15","C16","R30"],
- "probe":  ["TP1","TP2","TP3","TP4"],
+            "U10","L2","D6","C12","C13","C14","U11","C15","C16","R30",
+            "F1","F2","D7","#FLG1","#FLG2","#FLG4","#FLG5"],
+ "probe":  ["TP1","TP2","TP3","TP4","TP5"],
 }
 BLOCK_POS = {"bridge":(80,80),"protect":(80,400),"sink":(480,80),"logic":(880,80),
              "safety":(880,400),"sense":(480,400),"io":(1200,80),"decoup":(1200,300),
@@ -238,6 +249,8 @@ FP = {
  "TP1":"TestPoint:TestPoint_Pad_D1.5mm","TP2":"TestPoint:TestPoint_Pad_D1.5mm",
  "TP3":"TestPoint:TestPoint_Pad_D1.5mm","TP4":"TestPoint:TestPoint_Pad_D1.5mm",
  "U12":"Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+ "F1":"Fuse:Fuse_1206_3216Metric","F2":"Fuse:Fuse_1206_3216Metric",
+ "D7":"Diode_SMD:D_SMA",
  "J3":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
 }
 def fp_of(ref):
@@ -247,10 +260,10 @@ def fp_of(ref):
     return ""
 
 NETS = {
- "VS":   [("Q1","3"),("Q2","3"),("R1","1"),("R2","1"),("D1","2"),("D2","2"),("J1","1"),
+ "VS":   [("Q1","3"),("Q2","3"),("R1","1"),("R2","1"),("D1","2"),("D2","2"),
           ("U3","5"),("C8","1"),("D5","1"),("C11","1"),("R27","1"),
-          ("U10","5"),("U10","4"),("C13","1"),("R30","1"),("TP1","1")],
- "GND":  [("Q5","1"),("Q6","1"),("R5","2"),("R6","2"),("U3","2"),("R9","2"),("R8","2"),
+          ("U10","5"),("U10","4"),("C13","1"),("R30","1"),("TP1","1"),("F2","2"),("#FLG1","1")],
+ "GND":  [("#FLG5","1"),("D7","2"),("Q5","1"),("Q6","1"),("R5","2"),("R6","2"),("U3","2"),("R9","2"),("R8","2"),
           ("Q8","1"),("R12","2"),("C1","2"),("RV1","3"),("R14","2"),
           ("U1","7"),("U2","7"),("U1","9"),("U1","11"),("U1","13"),
           ("U5","7"),("U6","7"),("U5","9"),("U5","10"),("U5","12"),("U5","13"),
@@ -262,7 +275,9 @@ NETS = {
           ("C9","2"),("C10","2"),("C11","2"),("R28","2"),("U9","3"),("J4","2"),
           ("U10","2"),("C13","2"),("C14","2"),("D6","2"),("U11","1"),("C15","2"),("C16","2"),
           ("R30","2")],
- "VBAT": [("J1","2"),("J4","1"),("U9","6"),("U9","5"),("L1","1"),("C10","1"),("TP4","1")],
+ "VBAT": [("F1","2"),("U9","6"),("U9","5"),("L1","1"),("C10","1"),("TP4","1"),("#FLG4","1")],
+ "VBAT_IN":[("J1","2"),("J4","1"),("F1","1"),("D7","1")],
+ "VS_IN": [("J1","1"),("F2","1")],
  "BOOST_SW":   [("L1","2"),("U9","4"),("D5","2")],
  "BOOST_FB":   [("U9","1"),("R27","2"),("R28","1")],
  "BOOST_COMP": [("U9","2"),("R29","1")],
@@ -271,9 +286,10 @@ NETS = {
  "BUCK_CB":    [("U10","1"),("C12","1")],
  "+5V":  [("J1","3"),("U1","14"),("U2","14"),("U5","14"),("U6","14"),("U4","8"),
           ("R16","1"),("R19","1"),("R20","1"),("RV1","1"),
-          ("C3","1"),("C4","1"),("C5","1"),("C6","1"),("C7","1"),
+          ("C3","1"),("C4","1"),("C5","1"),("C6","1"),("C7","1"),("#FLG2","1"),
           ("L2","2"),("U10","3"),("C14","1"),("U11","3"),("C15","1"),("TP2","1")],
- "VDDA": [("R10","1"),("U11","2"),("C16","1"),("TP3","1"),("U12","8"),("R35","1"),("C21","1")],
+ "VDDA": [("R10","1"),("U11","2"),("C16","1"),("TP3","1"),("U12","8"),("R35","1"),("C21","1"),
+],
  "A1":   [("U2","8"),("R3","1"),("R21","1")],
  "A2":   [("U2","11"),("R4","1"),("R22","1")],
  "LG1":  [("R22","2"),("Q3","2"),("R23","1")],
@@ -300,7 +316,7 @@ NETS = {
  "VZ_OUT":[("U12","1"),("R32","2"),("C17","2"),("R37","1")],
  "VREF":  [("R35","2"),("R36","1"),("U12","5"),("C20","1")],
  "VREF_B":[("U12","6"),("U12","7"),("R34","2"),("C18","2")],
- "ADC_IN":[("R37","2"),("C19","1"),("J3","1")],
+ "ADC_IN":[("R37","2"),("C19","1"),("J3","1"),("TP5","1")],
  "IN1":  [("J1","5"),("U1","1"),("U2","2")],
  "IN2":  [("J1","6"),("U1","3"),("U2","5")],
  "IN1B": [("U1","2"),("U2","13")],
@@ -317,9 +333,18 @@ NETS = {
  "TL_K":    [("U7","1"),("U7","3"),("R19","2"),("R17","1")],
 }
 
+MECH = [  # no-pin parts: mounting holes + fiducials (schematic 2D位置无电学意义)
+ ("H1","MountingHole:MountingHole_2.6mm_M2.5",1210,620),("H2","MountingHole:MountingHole_2.6mm_M2.5",1390,620),
+ ("H3","MountingHole:MountingHole_2.6mm_M2.5",1210,760),("H4","MountingHole:MountingHole_2.6mm_M2.5",1390,760),
+ ("FID1","Fiducial:Fiducial_1mm_Mask2mm",1300,590),("FID2","Fiducial:Fiducial_1mm_Mask2mm",1210,690),
+ ("FID3","Fiducial:Fiducial_1mm_Mask2mm",1390,690),
+]
+
 def build(path):
     libs = {}
     for _r, lib, nm, _v, _u in COMPS: libs["%s:%s" % (lib, nm)] = lib_block(lib, nm)
+    for _nm in ("MountingHole","Fiducial"):
+        libs["Mechanical:%s" % _nm] = lib_block("Mechanical", _nm)
     libtxt = "\n".join("\t\t" + s.replace("\n", "\n\t\t") for s in libs.values())
     body = ""; n = 0
     coord = {}; conf = []; pincoord = {}
@@ -335,6 +360,11 @@ def build(path):
             pins = pu.get(unit, {})
             for pin, (px, py) in pins.items():
                 pincoord[(ref, pin)] = (round(x+px, 3), round(y-py, 3))
+    for _ref, _fp, _x, _y in MECH:
+        n += 1
+        _nm = "Fiducial" if _ref.startswith("FID") else "MountingHole"
+        body += place(n, _ref, "Mechanical", _nm, "FID" if _ref.startswith("FID") else "M2.5",
+                      1, _x, _y, _fp) + "\n"
     bad = []
     for net, nodes in NETS.items():
         for ref, pin in nodes:
