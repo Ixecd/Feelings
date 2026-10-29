@@ -9,11 +9,11 @@ SYMS = "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols"
 LIBFILE = {"Device":"Device.kicad_sym","Transistor_FET":"Transistor_FET.kicad_sym",
            "Transistor_BJT":"Transistor_BJT.kicad_sym","Amplifier_Operational":"Amplifier_Operational.kicad_sym",
            "Comparator":"Comparator.kicad_sym","Reference_Voltage":"Reference_Voltage.kicad_sym",
-           "Isolator_Analog":"Isolator_Analog.kicad_sym",
            "Regulator_Switching":"Regulator_Switching.kicad_sym",
            "Regulator_Linear":"Regulator_Linear.kicad_sym",
            "tvns_power":"tvns_power.kicad_sym",
-           "74xx":"74xx.kicad_sym","Connector_Generic":"Connector_Generic.kicad_sym"}
+           "74xx":"74xx.kicad_sym","Connector_Generic":"Connector_Generic.kicad_sym",
+           "Connector":"Connector.kicad_sym"}
 
 def _extract(lib, name):
     here = os.path.dirname(os.path.abspath(__file__))
@@ -112,10 +112,16 @@ COMPS = [
  # --- low-side gate resistors + pulldowns ---
  ("R21","Device","R","22R",C((1,50,40))),("R22","Device","R","22R",C((1,50,70))),
  ("R23","Device","R","10k",C((1,45,55))),("R24","Device","R","10k",C((1,45,85))),
- # --- interface voltage sense (electrode V -> isolated amp -> header) ---
- ("R25","Device","R","1M",C((1,160,30))),("R26","Device","R","51k",C((1,160,60))),
- ("U8","Isolator_Analog","AMC1351DWV","AMC1351",C((1,200,45))),
- ("J3","Connector_Generic","Conn_01x03","VZ_OUT",C((1,360,270))),
+ # --- interface voltage sense: 4-resistor diff amp (bipolar, board-referenced) ---
+ ("R31","Device","R","1M",C((1,150,30))),("R32","Device","R","51k",C((1,180,30))),
+ ("R33","Device","R","1M",C((1,150,60))),("R34","Device","R","51k",C((1,180,60))),
+ ("R35","Device","R","10k",C((1,120,90))),("R36","Device","R","10k",C((1,120,120))),
+ ("R37","Device","R","100R",C((1,210,45))),
+ ("C17","Device","C","100p",C((1,165,20))),("C18","Device","C","100p",C((1,165,50))),
+ ("C19","Device","C","100n",C((1,225,45))),("C20","Device","C","100n",C((1,120,150))),
+ ("C21","Device","C","100n",C((1,215,110))),
+ ("U12","Amplifier_Operational","MCP6002-xSN","MCP6002",None),
+ ("J3","Connector_Generic","Conn_01x02","SENSE",C((1,360,270))),
  # logic (multi-unit)
  ("U1","74xx","74HC04","SN74HC04",None),               # 6 units, placed below
  ("U2","74xx","74LS08","SN74HC08",None),               # 4 units
@@ -151,6 +157,12 @@ COMPS = [
  ("U11","Regulator_Linear","AMS1117-3.3","AMS1117-3.3",C((1,720,140))),
  ("C15","Device","C","10u",C((1,690,160))),
  ("C16","Device","C","10u",C((1,760,160))),
+ # --- bench: 30V bleeder + test points ---
+ ("R30","Device","R","1M",C((1,600,180))),
+ ("TP1","Connector","TestPoint","VS",C((1,520,220))),
+ ("TP2","Connector","TestPoint","+5V",C((1,570,220))),
+ ("TP3","Connector","TestPoint","VDDA",C((1,620,220))),
+ ("TP4","Connector","TestPoint","VBAT",C((1,670,220))),
 ]
 # unit placements for the multi-unit ICs: ref -> [(unit,x,y),...]
 UNITS = {
@@ -159,6 +171,7 @@ UNITS = {
  "U4": [(1,470,150),(2,470,200)],
  "U5": [(1,270,40),(2,300,40),(3,270,70),(4,300,70)],
  "U6": [(1,270,160),(2,300,160),(3,270,190),(4,300,190)],
+ "U12":[(1,190,30),(2,190,95)],
 }
 URES = {}
 for _c in COMPS:
@@ -171,15 +184,17 @@ BLOCKS = {
  "sink":   ["U3","Q7","Q8","Q9","R9","R7","R8","R10","R11","R12","C1","RV1","R13","R14","R15"],
  "logic":  ["U1","U2"],
  "safety": ["U4","U5","U6","U7","R16","R17","R18","R19","R20"],
- "sense":  ["U8","R25","R26"],
+ "sense":  ["U12","R31","R32","R33","R34","R35","R36","R37",
+            "C17","C18","C19","C20","C21"],
  "io":     ["J1","J3"],
  "decoup": ["C3","C4","C5","C6","C7","C8"],
  "power":  ["U9","L1","D5","R27","R28","R29","C9","C10","C11","J4",
-            "U10","L2","D6","C12","C13","C14","U11","C15","C16"],
+            "U10","L2","D6","C12","C13","C14","U11","C15","C16","R30"],
+ "probe":  ["TP1","TP2","TP3","TP4"],
 }
 BLOCK_POS = {"bridge":(80,80),"protect":(80,400),"sink":(480,80),"logic":(880,80),
              "safety":(880,400),"sense":(480,400),"io":(1200,80),"decoup":(1200,300),
-             "power":(480,600)}
+             "power":(480,600),"probe":(480,760)}
 _NC, _DX, _DY = 5, 50, 50
 def relayout():
     out = {}
@@ -211,7 +226,6 @@ FP = {
  "C2":"Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm",
  "D1":"Diode_SMD:D_SOD-123","D2":"Diode_SMD:D_SOD-123",
  "D3":"Diode_SMD:D_SMA","D4":"Diode_SMD:D_SMA",
- "U8":"Package_SO:SOIC-8_7.5x5.85mm_P1.27mm",
  "J3":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
  "U9":"Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
  "L1":"Inductor_SMD:L_1210_3225Metric",
@@ -221,6 +235,10 @@ FP = {
  "L2":"Inductor_SMD:L_1210_3225Metric",
  "D6":"Diode_SMD:D_SMA",
  "U11":"Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+ "TP1":"TestPoint:TestPoint_Pad_D1.5mm","TP2":"TestPoint:TestPoint_Pad_D1.5mm",
+ "TP3":"TestPoint:TestPoint_Pad_D1.5mm","TP4":"TestPoint:TestPoint_Pad_D1.5mm",
+ "U12":"Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+ "J3":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
 }
 def fp_of(ref):
     if ref in FP: return FP[ref]
@@ -231,7 +249,7 @@ def fp_of(ref):
 NETS = {
  "VS":   [("Q1","3"),("Q2","3"),("R1","1"),("R2","1"),("D1","2"),("D2","2"),("J1","1"),
           ("U3","5"),("C8","1"),("D5","1"),("C11","1"),("R27","1"),
-          ("U10","5"),("U10","4"),("C13","1")],
+          ("U10","5"),("U10","4"),("C13","1"),("R30","1"),("TP1","1")],
  "GND":  [("Q5","1"),("Q6","1"),("R5","2"),("R6","2"),("U3","2"),("R9","2"),("R8","2"),
           ("Q8","1"),("R12","2"),("C1","2"),("RV1","3"),("R14","2"),
           ("U1","7"),("U2","7"),("U1","9"),("U1","11"),("U1","13"),
@@ -239,10 +257,12 @@ NETS = {
           ("U6","4"),("U6","5"),("U6","9"),("U6","10"),("U6","12"),("U6","13"),
           ("U4","4"),("U4","5"),("U4","6"),("U7","2"),("R18","2"),
           ("J1","4"),("C3","2"),("C4","2"),("C5","2"),("C6","2"),("C7","2"),("C8","2"),
-          ("R23","2"),("R24","2"),("U8","5"),("J3","3"),
+          ("R23","2"),("R24","2"),("U12","4"),("R36","2"),("C19","2"),("C20","2"),
+          ("C21","2"),("J3","2"),
           ("C9","2"),("C10","2"),("C11","2"),("R28","2"),("U9","3"),("J4","2"),
-          ("U10","2"),("C13","2"),("C14","2"),("D6","2"),("U11","1"),("C15","2"),("C16","2")],
- "VBAT": [("J1","2"),("J4","1"),("U9","6"),("U9","5"),("L1","1"),("C10","1")],
+          ("U10","2"),("C13","2"),("C14","2"),("D6","2"),("U11","1"),("C15","2"),("C16","2"),
+          ("R30","2")],
+ "VBAT": [("J1","2"),("J4","1"),("U9","6"),("U9","5"),("L1","1"),("C10","1"),("TP4","1")],
  "BOOST_SW":   [("L1","2"),("U9","4"),("D5","2")],
  "BOOST_FB":   [("U9","1"),("R27","2"),("R28","1")],
  "BOOST_COMP": [("U9","2"),("R29","1")],
@@ -251,9 +271,9 @@ NETS = {
  "BUCK_CB":    [("U10","1"),("C12","1")],
  "+5V":  [("J1","3"),("U1","14"),("U2","14"),("U5","14"),("U6","14"),("U4","8"),
           ("R16","1"),("R19","1"),("R20","1"),("RV1","1"),
-          ("C3","1"),("C4","1"),("C5","1"),("C6","1"),("C7","1"),("U8","1"),
-          ("L2","2"),("U10","3"),("C14","1"),("U11","3"),("C15","1")],
- "VDDA": [("R10","1"),("U8","8"),("U11","2"),("C16","1")],
+          ("C3","1"),("C4","1"),("C5","1"),("C6","1"),("C7","1"),
+          ("L2","2"),("U10","3"),("C14","1"),("U11","3"),("C15","1"),("TP2","1")],
+ "VDDA": [("R10","1"),("U11","2"),("C16","1"),("TP3","1"),("U12","8"),("R35","1"),("C21","1")],
  "A1":   [("U2","8"),("R3","1"),("R21","1")],
  "A2":   [("U2","11"),("R4","1"),("R22","1")],
  "LG1":  [("R22","2"),("Q3","2"),("R23","1")],
@@ -261,7 +281,7 @@ NETS = {
  "G1":   [("Q1","2"),("R1","2"),("D1","1"),("Q5","3")],
  "G2":   [("Q2","2"),("R2","2"),("D2","1"),("Q6","3")],
  "MID1": [("Q1","1"),("Q3","3"),("C2","1")],
- "MID2": [("Q2","1"),("Q4","3"),("D3","2"),("D4","2"),("J2","2"),("R26","2"),("U8","3"),("U8","4")],
+ "MID2": [("Q2","1"),("Q4","3"),("D3","2"),("D4","2"),("J2","2"),("R33","1")],
  "B":    [("Q3","1"),("Q4","1"),("Q7","3")],
  "S":    [("Q7","1"),("R9","1"),("U3","4"),("Q9","2"),("U4","3")],
  "QG":   [("Q7","2"),("R7","2"),("R8","1")],
@@ -273,11 +293,14 @@ NETS = {
  "QDB":  [("Q8","2"),("R11","2"),("R12","1")],
  "VN":   [("RV1","2"),("R13","1")],
  "VN2":  [("R13","2"),("R14","1"),("R15","1")],
- "EL1":  [("C2","2"),("D3","1"),("D4","1"),("J2","1"),("R25","1")],
+ "EL1":  [("C2","2"),("D3","1"),("D4","1"),("J2","1"),("R31","1")],
  "AWD":  [("R10","2"),("Q9","3")],
- "VZ":   [("R25","2"),("R26","1"),("U8","2")],
- "ISO_P":[("U8","7"),("J3","1")],
- "ISO_N":[("U8","6"),("J3","2")],
+ "VZP":   [("R31","2"),("R32","1"),("U12","2"),("C17","1")],
+ "VZN":   [("R33","2"),("R34","1"),("U12","3"),("C18","1")],
+ "VZ_OUT":[("U12","1"),("R32","2"),("C17","2"),("R37","1")],
+ "VREF":  [("R35","2"),("R36","1"),("U12","5"),("C20","1")],
+ "VREF_B":[("U12","6"),("U12","7"),("R34","2"),("C18","2")],
+ "ADC_IN":[("R37","2"),("C19","1"),("J3","1")],
  "IN1":  [("J1","5"),("U1","1"),("U2","2")],
  "IN2":  [("J1","6"),("U1","3"),("U2","5")],
  "IN1B": [("U1","2"),("U2","13")],
