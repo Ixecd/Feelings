@@ -247,6 +247,7 @@ FP = {
  "U11":"Package_TO_SOT_SMD:SOT-223-3_TabPin2",
  "TP1":"TestPoint:TestPoint_Pad_D1.5mm","TP2":"TestPoint:TestPoint_Pad_D1.5mm",
  "TP3":"TestPoint:TestPoint_Pad_D1.5mm","TP4":"TestPoint:TestPoint_Pad_D1.5mm",
+ "TP5":"TestPoint:TestPoint_Pad_D1.5mm",
  "U12":"Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
  "F1":"Fuse:Fuse_1206_3216Metric","F2":"Fuse:Fuse_1206_3216Metric",
  "D7":"Diode_SMD:D_SMA",

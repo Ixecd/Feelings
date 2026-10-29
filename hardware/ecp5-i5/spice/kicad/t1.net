@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-29T16:16:45")
+		(date "2026-10-29T16:18:16")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -4984,11 +4984,11 @@
 		(comp
 			(ref "TP5")
 			(value "VZ_OUT")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint")
-				)
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
 				(field
 					(name "Datasheet") "~")
 				(field

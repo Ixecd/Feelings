@@ -8441,7 +8441,7 @@
 		(uuid "00000000-0000-0000-0000-000000000116")
 		(property "Reference" "TP5" (at 680 757.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "VZ_OUT" (at 680 762.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "" (at 680 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (at 680 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 680 760 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "TP5") (unit 1))))
 	)
