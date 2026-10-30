@@ -22795,6 +22795,42 @@
 		(layer "Edge.Cuts")
 		(uuid "82ebdcc4-7b1a-4558-ab48-6fb425667c1f")
 	)
+	(gr_text "J1  1=VS_IN(30V)  2=VBAT  3=5V_IN"
+		(at 12 63 0)
+		(layer "F.SilkS")
+		(uuid "ec6cc86b-e892-4d1f-ae0f-4d544adc56a2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "4=GND  5=IN1  6=IN2  7=EN  8=TRIP_RST"
+		(at 12 66 0)
+		(layer "F.SilkS")
+		(uuid "6598864c-8740-4ede-80e4-7583d9be99ba")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "! FEED 5V_IN OR VS_IN, NOT BOTH"
+		(at 12 69 0)
+		(layer "F.SilkS")
+		(uuid "ef549992-209a-4caa-8d95-546ad99ad9a7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
 	(segment
 		(start 66.605 26.3915)
 		(end 66.605 28.83)
