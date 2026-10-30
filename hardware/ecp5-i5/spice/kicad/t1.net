@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-30T14:25:53")
+		(date "2026-10-30T14:48:57")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -597,11 +597,11 @@
 		(comp
 			(ref "C11")
 			(value "22u/50V")
-			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(footprint "Capacitor_SMD:C_1812_4532Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+					(name "Footprint") "Capacitor_SMD:C_1812_4532Metric")
 				(field
 					(name "Datasheet") "~")
 				(field

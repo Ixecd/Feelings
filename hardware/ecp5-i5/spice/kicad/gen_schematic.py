@@ -246,7 +246,7 @@ FP = {
  "D8":"Diode_SMD:D_SOD-123",
  "U13":"Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
  "C2":"Capacitor_SMD:C_1812_4532Metric",
- "C10":"Capacitor_SMD:C_0805_2012Metric","C11":"Capacitor_SMD:C_1210_3225Metric",
+ "C10":"Capacitor_SMD:C_0805_2012Metric","C11":"Capacitor_SMD:C_1812_4532Metric",
  "C13":"Capacitor_SMD:C_1206_3216Metric","C14":"Capacitor_SMD:C_1210_3225Metric",
  "C15":"Capacitor_SMD:C_0805_2012Metric","C16":"Capacitor_SMD:C_0805_2012Metric",
  "D1":"Diode_SMD:D_SOD-123","D2":"Diode_SMD:D_SOD-123",

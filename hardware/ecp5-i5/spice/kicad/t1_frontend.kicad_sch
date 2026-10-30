@@ -8668,7 +8668,7 @@
 		(uuid "00000000-0000-0000-0000-000000000100")
 		(property "Reference" "C11" (at 630 647.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "22u/50V" (at 630 652.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 630 650 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric" (at 630 650 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Datasheet" "~" (at 630 650 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(instances (project "feelings" (path "/00000000-0000-0000-0000-000000000001" (reference "C11") (unit 1))))
 	)
