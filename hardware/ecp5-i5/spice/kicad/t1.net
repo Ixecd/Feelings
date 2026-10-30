@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-29T20:30:33")
+		(date "2026-10-30T14:18:25")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -1460,7 +1460,7 @@
 		)
 		(comp
 			(ref "D5")
-			(value "SS36")
+			(value "B360A")
 			(footprint "Diode_SMD:D_SMA")
 			(datasheet "~")
 			(fields
@@ -1514,7 +1514,7 @@
 		)
 		(comp
 			(ref "D6")
-			(value "SS26")
+			(value "B360A")
 			(footprint "Diode_SMD:D_SMA")
 			(datasheet "~")
 			(fields
@@ -1676,12 +1676,12 @@
 		)
 		(comp
 			(ref "F1")
-			(value "0.5A")
-			(footprint "Fuse:Fuse_1206_3216Metric")
+			(value "0.5A/30V")
+			(footprint "Fuse:Fuse_1812_4532Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+					(name "Footprint") "Fuse:Fuse_1812_4532Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -1730,12 +1730,12 @@
 		)
 		(comp
 			(ref "F2")
-			(value "0.1A")
-			(footprint "Fuse:Fuse_1206_3216Metric")
+			(value "0.1A/60V")
+			(footprint "Fuse:Fuse_1812_4532Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+					(name "Footprint") "Fuse:Fuse_1812_4532Metric")
 				(field
 					(name "Datasheet") "~")
 				(field

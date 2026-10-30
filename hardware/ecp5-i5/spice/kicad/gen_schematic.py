@@ -140,7 +140,7 @@ COMPS = [
  # --- power: 1S Li-ion -> 30V boost (TPS61170) ---
  ("U9","tvns_power","TPS61170","TPS61170",C((1,600,80))),
  ("L1","Device","L","10uH",C((1,560,60))),
- ("D5","Device","D_Schottky","SS36",C((1,640,60))),
+ ("D5","Device","D_Schottky","B360A",C((1,640,60))),
  ("R27","Device","R","234k",C((1,640,100))),
  ("R28","Device","R","10k",C((1,640,120))),
  ("R29","Device","R","10k",C((1,600,120))),
@@ -151,7 +151,7 @@ COMPS = [
  # --- power: 5V buck (LMR16006YQ5) + 3.3V LDO (AMS1117) ---
  ("U10","Regulator_Switching","LMR16006YQ5","LMR16006Y",C((1,720,80))),
  ("L2","Device","L","22uH",C((1,720,60))),
- ("D6","Device","D_Schottky","SS26",C((1,760,80))),
+ ("D6","Device","D_Schottky","B360A",C((1,760,80))),
  ("C12","Device","C","100n",C((1,700,100))),
  ("C13","Device","C","4.7u",C((1,680,120))),
  ("C14","Device","C","22u",C((1,780,100))),
@@ -174,7 +174,7 @@ COMPS = [
  ("D8","Device","D_Zener","12V",C((1,110,175))),
  ("R38","Device","R","54.9k",C((1,700,200))),("R39","Device","R","10k",C((1,740,200))),
  # --- bench input protection: polyfuse + TVS (VS / VBAT) ---
- ("F1","Device","Fuse","0.5A",C((1,520,60))),("F2","Device","Fuse","0.1A",C((1,520,90))),
+ ("F1","Device","Fuse","0.5A/30V",C((1,520,60))),("F2","Device","Fuse","0.1A/60V",C((1,520,90))),
  ("D7","Device","D_TVS","SMAJ5.0A",C((1,520,120))),
  # --- ERC power flags (no BOM / no board) ---
  ("#FLG1","power","PWR_FLAG","VS",C((1,760,60))),
@@ -260,7 +260,7 @@ FP = {
  "TP3":"TestPoint:TestPoint_Pad_D1.5mm","TP4":"TestPoint:TestPoint_Pad_D1.5mm",
  "TP5":"TestPoint:TestPoint_Pad_D1.5mm",
  "U12":"Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
- "F1":"Fuse:Fuse_1206_3216Metric","F2":"Fuse:Fuse_1206_3216Metric",
+ "F1":"Fuse:Fuse_1812_4532Metric","F2":"Fuse:Fuse_1812_4532Metric",
  "D7":"Diode_SMD:D_SMA",
  "J3":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left",
  "J4":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left",
