@@ -8,7 +8,7 @@
 | 文件 | 用途 |
 |---|---|
 | `t1-gerber.zip` | Gerber + 钻孔（4 层，直接传嘉立创）|
-| `t1-bom.csv` | BOM（51 组，22 组已填 LCSC）：Comment / Designator / Footprint / LCSC / Qty |
+| `t1-bom.csv` | BOM（53 组，23 组已填 LCSC）：Comment / Designator / Footprint / LCSC / Qty |
 | `t1-cpl.csv` | 贴片坐标：原点左下、Y 向上（嘉立创 SMT 格式）|
 | `t1_frontend-pos.csv` | KiCad 原生坐标（备用，Y 向下）|
 | `*.drl` | PTH / NPTH 分开（嘉立创要求不合并）|
@@ -32,7 +32,7 @@
 ## 装配（全贴片 SMT）
 
 ```
-全部 100 个器件都是 SMD（F1/F2 改 1812）（0603/0805/1206、SOT-23/23-5/23-6、SOIC-8/14、
+全部 100 个器件都是 SMD（F1/F2 = 1812，RV1 = 3224W）（0603/0805/1206、SOT-23/23-5/23-6、SOIC-8/14、
 SMA/SOD-123、1812、WSON-6、SMD 排针、SMD 微调电位器）——没有直插件。
 ```
 

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-30T14:18:25")
+		(date "2026-10-30T14:25:53")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -434,7 +434,7 @@
 		)
 		(comp
 			(ref "C8")
-			(value "100n")
+			(value "100n/50V")
 			(footprint "Capacitor_SMD:C_0603_1608Metric")
 			(datasheet "~")
 			(fields
@@ -543,11 +543,11 @@
 		(comp
 			(ref "C10")
 			(value "10u")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -596,12 +596,12 @@
 		)
 		(comp
 			(ref "C11")
-			(value "22u")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(value "22u/50V")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -704,12 +704,12 @@
 		)
 		(comp
 			(ref "C13")
-			(value "4.7u")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(value "4.7u/50V")
+			(footprint "Capacitor_SMD:C_1206_3216Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -759,11 +759,11 @@
 		(comp
 			(ref "C14")
 			(value "22u")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -813,11 +813,11 @@
 		(comp
 			(ref "C15")
 			(value "10u")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -867,11 +867,11 @@
 		(comp
 			(ref "C16")
 			(value "10u")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -4830,7 +4830,7 @@
 		)
 		(comp
 			(ref "R38")
-			(value "54.9k")
+			(value "54.9k 1%")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
@@ -4884,7 +4884,7 @@
 		)
 		(comp
 			(ref "R39")
-			(value "10k")
+			(value "10k 1%")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
@@ -5101,11 +5101,11 @@
 		(comp
 			(ref "RV1")
 			(value "1k")
-			(footprint "Potentiometer_SMD:Potentiometer_Bourns_3214G_Horizontal")
+			(footprint "Potentiometer_SMD:Potentiometer_Bourns_3224W_Vertical")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Potentiometer_SMD:Potentiometer_Bourns_3214G_Horizontal")
+					(name "Footprint") "Potentiometer_SMD:Potentiometer_Bourns_3224W_Vertical")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -7929,8 +7929,8 @@
 			)
 			(node
 				(ref "RV1")
-				(pin "1")
-				(pinfunction "1_1")
+				(pin "3")
+				(pinfunction "3_3")
 				(pintype "passive")
 			)
 			(node
@@ -8643,8 +8643,8 @@
 			)
 			(node
 				(ref "RV1")
-				(pin "3")
-				(pinfunction "3_3")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
