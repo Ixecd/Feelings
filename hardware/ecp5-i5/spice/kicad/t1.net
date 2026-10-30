@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/Users/qc/Feelings/hardware/ecp5-i5/spice/kicad/t1_frontend.kicad_sch")
-		(date "2026-10-30T15:22:25")
+		(date "2026-10-30T21:31:49")
 		(tool "Eeschema 10.0.3")
 		(sheet
 			(number "1")
@@ -201,7 +201,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000086")
+			(tstamps "00000000-0000-0000-0000-000000000088")
 			(units
 				(unit
 					(name "A")
@@ -255,7 +255,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000087")
+			(tstamps "00000000-0000-0000-0000-000000000089")
 			(units
 				(unit
 					(name "A")
@@ -309,7 +309,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000088")
+			(tstamps "00000000-0000-0000-0000-000000000090")
 			(units
 				(unit
 					(name "A")
@@ -363,7 +363,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000089")
+			(tstamps "00000000-0000-0000-0000-000000000091")
 			(units
 				(unit
 					(name "A")
@@ -417,7 +417,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000090")
+			(tstamps "00000000-0000-0000-0000-000000000092")
 			(units
 				(unit
 					(name "A")
@@ -471,7 +471,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000091")
+			(tstamps "00000000-0000-0000-0000-000000000093")
 			(units
 				(unit
 					(name "A")
@@ -525,7 +525,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000098")
+			(tstamps "00000000-0000-0000-0000-000000000100")
 			(units
 				(unit
 					(name "A")
@@ -579,7 +579,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000099")
+			(tstamps "00000000-0000-0000-0000-000000000101")
 			(units
 				(unit
 					(name "A")
@@ -633,7 +633,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000100")
+			(tstamps "00000000-0000-0000-0000-000000000102")
 			(units
 				(unit
 					(name "A")
@@ -687,7 +687,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000105")
+			(tstamps "00000000-0000-0000-0000-000000000107")
 			(units
 				(unit
 					(name "A")
@@ -741,7 +741,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000106")
+			(tstamps "00000000-0000-0000-0000-000000000108")
 			(units
 				(unit
 					(name "A")
@@ -795,7 +795,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000107")
+			(tstamps "00000000-0000-0000-0000-000000000109")
 			(units
 				(unit
 					(name "A")
@@ -849,7 +849,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000109")
+			(tstamps "00000000-0000-0000-0000-000000000111")
 			(units
 				(unit
 					(name "A")
@@ -903,7 +903,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000110")
+			(tstamps "00000000-0000-0000-0000-000000000112")
 			(units
 				(unit
 					(name "A")
@@ -1227,7 +1227,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000125")
+			(tstamps "00000000-0000-0000-0000-000000000127")
 			(units
 				(unit
 					(name "A")
@@ -1281,7 +1281,61 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000126")
+			(tstamps "00000000-0000-0000-0000-000000000128")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "100n")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "~")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "t1_frontend.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000000000054")
 			(units
 				(unit
 					(name "A")
@@ -1551,7 +1605,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000094")
+			(tstamps "00000000-0000-0000-0000-000000000096")
 			(units
 				(unit
 					(name "A")
@@ -1605,7 +1659,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000104")
+			(tstamps "00000000-0000-0000-0000-000000000106")
 			(units
 				(unit
 					(name "A")
@@ -1659,7 +1713,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000132")
+			(tstamps "00000000-0000-0000-0000-000000000134")
 			(units
 				(unit
 					(name "A")
@@ -1713,7 +1767,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000127")
+			(tstamps "00000000-0000-0000-0000-000000000129")
 			(units
 				(unit
 					(name "A")
@@ -1767,7 +1821,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000130")
+			(tstamps "00000000-0000-0000-0000-000000000132")
 			(units
 				(unit
 					(name "A")
@@ -1821,7 +1875,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000131")
+			(tstamps "00000000-0000-0000-0000-000000000133")
 			(units
 				(unit
 					(name "A")
@@ -1875,7 +1929,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000141")
+			(tstamps "00000000-0000-0000-0000-000000000143")
 			(units
 				(unit
 					(name "A")
@@ -1922,7 +1976,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000142")
+			(tstamps "00000000-0000-0000-0000-000000000144")
 			(units
 				(unit
 					(name "A")
@@ -1969,7 +2023,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000143")
+			(tstamps "00000000-0000-0000-0000-000000000145")
 			(units
 				(unit
 					(name "A")
@@ -2016,7 +2070,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000137")
+			(tstamps "00000000-0000-0000-0000-000000000139")
 			(units
 				(unit
 					(name "A")
@@ -2063,7 +2117,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000138")
+			(tstamps "00000000-0000-0000-0000-000000000140")
 			(units
 				(unit
 					(name "A")
@@ -2110,7 +2164,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000139")
+			(tstamps "00000000-0000-0000-0000-000000000141")
 			(units
 				(unit
 					(name "A")
@@ -2157,7 +2211,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000140")
+			(tstamps "00000000-0000-0000-0000-000000000142")
 			(units
 				(unit
 					(name "A")
@@ -2204,7 +2258,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000084")
+			(tstamps "00000000-0000-0000-0000-000000000086")
 			(units
 				(unit
 					(name "A")
@@ -2276,7 +2330,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000085")
+			(tstamps "00000000-0000-0000-0000-000000000087")
 			(units
 				(unit
 					(name "A")
@@ -2294,11 +2348,11 @@
 		(comp
 			(ref "J3")
 			(value "SENSE")
-			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Left")
 			(datasheet "~")
 			(fields
 				(field
-					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Left")
 				(field
 					(name "Datasheet") "~")
 				(field
@@ -2307,8 +2361,8 @@
 			)
 			(libsource
 				(lib "Connector_Generic")
-				(part "Conn_01x02")
-				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+				(part "Conn_01x03")
+				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
 				(name "Sheetname")
@@ -2340,6 +2394,9 @@
 						)
 						(pin
 							(num "2")
+						)
+						(pin
+							(num "3")
 						)
 					)
 				)
@@ -2384,7 +2441,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000101")
+			(tstamps "00000000-0000-0000-0000-000000000103")
 			(units
 				(unit
 					(name "A")
@@ -2438,7 +2495,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000093")
+			(tstamps "00000000-0000-0000-0000-000000000095")
 			(units
 				(unit
 					(name "A")
@@ -2492,7 +2549,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000103")
+			(tstamps "00000000-0000-0000-0000-000000000105")
 			(units
 				(unit
 					(name "A")
@@ -3841,7 +3898,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000079")
+			(tstamps "00000000-0000-0000-0000-000000000081")
 			(units
 				(unit
 					(name "A")
@@ -3895,7 +3952,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000080")
+			(tstamps "00000000-0000-0000-0000-000000000082")
 			(units
 				(unit
 					(name "A")
@@ -3949,7 +4006,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000081")
+			(tstamps "00000000-0000-0000-0000-000000000083")
 			(units
 				(unit
 					(name "A")
@@ -4003,7 +4060,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000082")
+			(tstamps "00000000-0000-0000-0000-000000000084")
 			(units
 				(unit
 					(name "A")
@@ -4057,7 +4114,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000083")
+			(tstamps "00000000-0000-0000-0000-000000000085")
 			(units
 				(unit
 					(name "A")
@@ -4327,7 +4384,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000095")
+			(tstamps "00000000-0000-0000-0000-000000000097")
 			(units
 				(unit
 					(name "A")
@@ -4381,7 +4438,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000096")
+			(tstamps "00000000-0000-0000-0000-000000000098")
 			(units
 				(unit
 					(name "A")
@@ -4435,7 +4492,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000097")
+			(tstamps "00000000-0000-0000-0000-000000000099")
 			(units
 				(unit
 					(name "A")
@@ -4489,7 +4546,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000111")
+			(tstamps "00000000-0000-0000-0000-000000000113")
 			(units
 				(unit
 					(name "A")
@@ -4506,7 +4563,7 @@
 		)
 		(comp
 			(ref "R31")
-			(value "1M")
+			(value "1M 0.1%")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
@@ -4560,7 +4617,7 @@
 		)
 		(comp
 			(ref "R32")
-			(value "51k")
+			(value "51k 0.1%")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
@@ -4614,7 +4671,7 @@
 		)
 		(comp
 			(ref "R33")
-			(value "1M")
+			(value "1M 0.1%")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
@@ -4668,7 +4725,7 @@
 		)
 		(comp
 			(ref "R34")
-			(value "51k")
+			(value "51k 0.1%")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "~")
 			(fields
@@ -4921,7 +4978,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000128")
+			(tstamps "00000000-0000-0000-0000-000000000130")
 			(units
 				(unit
 					(name "A")
@@ -4975,7 +5032,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000129")
+			(tstamps "00000000-0000-0000-0000-000000000131")
 			(units
 				(unit
 					(name "A")
@@ -5029,7 +5086,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000122")
+			(tstamps "00000000-0000-0000-0000-000000000124")
 			(units
 				(unit
 					(name "A")
@@ -5083,7 +5140,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000123")
+			(tstamps "00000000-0000-0000-0000-000000000125")
 			(units
 				(unit
 					(name "A")
@@ -5137,7 +5194,61 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000124")
+			(tstamps "00000000-0000-0000-0000-000000000126")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R43")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(datasheet "~")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet") "~")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "")
+			)
+			(property
+				(name "Sheetfile")
+				(value "t1_frontend.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000000000053")
 			(units
 				(unit
 					(name "A")
@@ -5248,7 +5359,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000112")
+			(tstamps "00000000-0000-0000-0000-000000000114")
 			(units
 				(unit
 					(name "A")
@@ -5299,7 +5410,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000113")
+			(tstamps "00000000-0000-0000-0000-000000000115")
 			(units
 				(unit
 					(name "A")
@@ -5350,7 +5461,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000114")
+			(tstamps "00000000-0000-0000-0000-000000000116")
 			(units
 				(unit
 					(name "A")
@@ -5401,7 +5512,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000115")
+			(tstamps "00000000-0000-0000-0000-000000000117")
 			(units
 				(unit
 					(name "A")
@@ -5452,7 +5563,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000116")
+			(tstamps "00000000-0000-0000-0000-000000000118")
 			(units
 				(unit
 					(name "A")
@@ -5503,10 +5614,10 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000058" "00000000-0000-0000-0000-000000000057"
-				"00000000-0000-0000-0000-000000000056" "00000000-0000-0000-0000-000000000055"
-				"00000000-0000-0000-0000-000000000054" "00000000-0000-0000-0000-000000000059"
-				"00000000-0000-0000-0000-000000000053"
+			(tstamps "00000000-0000-0000-0000-000000000059" "00000000-0000-0000-0000-000000000060"
+				"00000000-0000-0000-0000-000000000058" "00000000-0000-0000-0000-000000000061"
+				"00000000-0000-0000-0000-000000000056" "00000000-0000-0000-0000-000000000057"
+				"00000000-0000-0000-0000-000000000055"
 			)
 			(units
 				(unit
@@ -5627,9 +5738,9 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000063" "00000000-0000-0000-0000-000000000064"
-				"00000000-0000-0000-0000-000000000062" "00000000-0000-0000-0000-000000000061"
-				"00000000-0000-0000-0000-000000000060"
+			(tstamps "00000000-0000-0000-0000-000000000066" "00000000-0000-0000-0000-000000000065"
+				"00000000-0000-0000-0000-000000000063" "00000000-0000-0000-0000-000000000064"
+				"00000000-0000-0000-0000-000000000062"
 			)
 			(units
 				(unit
@@ -5803,8 +5914,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000067" "00000000-0000-0000-0000-000000000066"
-				"00000000-0000-0000-0000-000000000065"
+			(tstamps "00000000-0000-0000-0000-000000000068" "00000000-0000-0000-0000-000000000069"
+				"00000000-0000-0000-0000-000000000067"
 			)
 			(units
 				(unit
@@ -5887,9 +5998,9 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000071" "00000000-0000-0000-0000-000000000070"
-				"00000000-0000-0000-0000-000000000069" "00000000-0000-0000-0000-000000000072"
-				"00000000-0000-0000-0000-000000000068"
+			(tstamps "00000000-0000-0000-0000-000000000073" "00000000-0000-0000-0000-000000000072"
+				"00000000-0000-0000-0000-000000000071" "00000000-0000-0000-0000-000000000074"
+				"00000000-0000-0000-0000-000000000070"
 			)
 			(units
 				(unit
@@ -6000,9 +6111,9 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000076" "00000000-0000-0000-0000-000000000075"
-				"00000000-0000-0000-0000-000000000077" "00000000-0000-0000-0000-000000000074"
-				"00000000-0000-0000-0000-000000000073"
+			(tstamps "00000000-0000-0000-0000-000000000078" "00000000-0000-0000-0000-000000000077"
+				"00000000-0000-0000-0000-000000000076" "00000000-0000-0000-0000-000000000079"
+				"00000000-0000-0000-0000-000000000075"
 			)
 			(units
 				(unit
@@ -6113,7 +6224,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000078")
+			(tstamps "00000000-0000-0000-0000-000000000080")
 			(units
 				(unit
 					(name "A")
@@ -6170,7 +6281,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000092")
+			(tstamps "00000000-0000-0000-0000-000000000094")
 			(units
 				(unit
 					(name "A")
@@ -6236,7 +6347,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000102")
+			(tstamps "00000000-0000-0000-0000-000000000104")
 			(units
 				(unit
 					(name "A")
@@ -6302,7 +6413,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000108")
+			(tstamps "00000000-0000-0000-0000-000000000110")
 			(units
 				(unit
 					(name "A")
@@ -6443,9 +6554,9 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "00000000-0000-0000-0000-000000000120" "00000000-0000-0000-0000-000000000119"
-				"00000000-0000-0000-0000-000000000118" "00000000-0000-0000-0000-000000000121"
-				"00000000-0000-0000-0000-000000000117"
+			(tstamps "00000000-0000-0000-0000-000000000122" "00000000-0000-0000-0000-000000000123"
+				"00000000-0000-0000-0000-000000000121" "00000000-0000-0000-0000-000000000120"
+				"00000000-0000-0000-0000-000000000119"
 			)
 			(units
 				(unit
@@ -7150,6 +7261,45 @@
 				(pin
 					(num "2")
 					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x03")
+			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x03")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
 					(type "passive")
 				)
 			)
@@ -8538,6 +8688,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "C24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "C3")
 				(pin "2")
 				(pintype "passive")
@@ -9022,6 +9177,27 @@
 		)
 		(net
 			(code "30")
+			(name "/I_SENSE")
+			(class "Default")
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R43")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
 			(name "/LG1")
 			(class "Default")
 			(node
@@ -9042,7 +9218,7 @@
 			)
 		)
 		(net
-			(code "31")
+			(code "32")
 			(name "/LG2")
 			(class "Default")
 			(node
@@ -9063,7 +9239,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "33")
 			(name "/LH1B")
 			(class "Default")
 			(node
@@ -9084,7 +9260,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "34")
 			(name "/LH2B")
 			(class "Default")
 			(node
@@ -9105,7 +9281,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "35")
 			(name "/MID1")
 			(class "Default")
 			(node
@@ -9127,7 +9303,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "36")
 			(name "/MID2")
 			(class "Default")
 			(node
@@ -9167,7 +9343,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "37")
 			(name "/N1")
 			(class "Default")
 			(node
@@ -9182,7 +9358,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "38")
 			(name "/N2")
 			(class "Default")
 			(node
@@ -9197,7 +9373,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "39")
 			(name "/OUT")
 			(class "Default")
 			(node
@@ -9212,7 +9388,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "40")
 			(name "/QDB")
 			(class "Default")
 			(node
@@ -9233,7 +9409,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "41")
 			(name "/QG")
 			(class "Default")
 			(node
@@ -9260,7 +9436,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "42")
 			(name "/QLB")
 			(class "Default")
 			(node
@@ -9275,7 +9451,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "43")
 			(name "/S")
 			(class "Default")
 			(node
@@ -9297,6 +9473,11 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R43")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R9")
 				(pin "1")
 				(pintype "passive")
@@ -9315,7 +9496,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "44")
 			(name "/TL_K")
 			(class "Default")
 			(node
@@ -9342,7 +9523,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "45")
 			(name "/TRIP_CMP")
 			(class "Default")
 			(node
@@ -9362,7 +9543,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "46")
 			(name "/TRIP_RST")
 			(class "Default")
 			(node
@@ -9388,7 +9569,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "47")
 			(name "/VBAT")
 			(class "Default")
 			(node
@@ -9427,7 +9608,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "48")
 			(name "/VBAT_IN")
 			(class "Default")
 			(node
@@ -9455,7 +9636,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "49")
 			(name "/VDDA")
 			(class "Default")
 			(node
@@ -9498,7 +9679,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "50")
 			(name "/VN")
 			(class "Default")
 			(node
@@ -9514,7 +9695,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "51")
 			(name "/VN2")
 			(class "Default")
 			(node
@@ -9534,7 +9715,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "/VREF")
 			(class "Default")
 			(node
@@ -9560,7 +9741,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "/VREF60")
 			(class "Default")
 			(node
@@ -9581,7 +9762,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "/VREF_B")
 			(class "Default")
 			(node
@@ -9607,7 +9788,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "/VS")
 			(class "Default")
 			(node
@@ -9706,7 +9887,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "/VS_IN")
 			(class "Default")
 			(node
@@ -9722,7 +9903,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "/VZN")
 			(class "Default")
 			(node
@@ -9748,7 +9929,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "/VZP")
 			(class "Default")
 			(node
@@ -9774,7 +9955,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "/VZ_OUT")
 			(class "Default")
 			(node
@@ -9799,7 +9980,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "unconnected-(U1-Pad8)")
 			(class "Default")
 			(node
@@ -9809,7 +9990,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "unconnected-(U1-Pad10)")
 			(class "Default")
 			(node
@@ -9819,7 +10000,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "unconnected-(U1-Pad12)")
 			(class "Default")
 			(node
@@ -9829,7 +10010,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "unconnected-(U4-Pad7)")
 			(class "Default")
 			(node
@@ -9839,7 +10020,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "unconnected-(U5-Pad8)")
 			(class "Default")
 			(node
@@ -9849,7 +10030,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "unconnected-(U5-Pad11)")
 			(class "Default")
 			(node
@@ -9859,7 +10040,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "unconnected-(U6-Pad6)")
 			(class "Default")
 			(node
@@ -9869,7 +10050,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "unconnected-(U6-Pad8)")
 			(class "Default")
 			(node
@@ -9879,7 +10060,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "unconnected-(U6-Pad11)")
 			(class "Default")
 			(node
@@ -9889,7 +10070,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "unconnected-(U13-Pad11)")
 			(class "Default")
 			(node
