@@ -8,7 +8,7 @@
 | 文件 | 用途 |
 |---|---|
 | `t1-gerber.zip` | Gerber + 钻孔（4 层，直接传嘉立创）|
-| `t1-bom.csv` | BOM（54 组，23 组已填 LCSC）：Comment / Designator / Footprint / LCSC / Qty |
+| `t1-bom.csv` | BOM（55 组，23 组已填 LCSC）：Comment / Designator / Footprint / LCSC / Qty |
 | `t1-cpl.csv` | 贴片坐标：原点左下、Y 向上（嘉立创 SMT 格式）|
 | `t1_frontend-pos.csv` | KiCad 原生坐标（备用，Y 向下）|
 | `*.drl` | PTH / NPTH 分开（嘉立创要求不合并）|
