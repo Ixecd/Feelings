@@ -2149,7 +2149,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "1M 0.1%"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4428,7 +4428,7 @@
 				)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "1M 0.1%"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19767,7 +19767,7 @@
 				)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "51k 0.1%"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21331,7 +21331,7 @@
 				)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "51k 0.1%"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
