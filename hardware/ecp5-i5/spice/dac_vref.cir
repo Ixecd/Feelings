@@ -1,0 +1,13 @@
+* DAC -> R44 62k -> VN2 (R14 10k) -> INP ; 电流 = V(VN2)/100
+Vdac dac 0 DC 0
+R44 dac vn2 62k
+R14 vn2 0 10k
+R15 vn2 inp 10k
+Rinp inp 0 1G
+.control
+dc Vdac 0 3.3 0.1
+print v(vn2) v(inp)
+let i = v(vn2)/100
+print i
+.endc
+.end

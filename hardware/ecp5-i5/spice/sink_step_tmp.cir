@@ -1,0 +1,27 @@
+* 设定值阶跃 0->0.45V，看电流过冲是否越过 5.1mA 熔断
+Vvs  vs 0 DC 30
+Vref ref 0 PULSE(0 0.45 1m 1u 1u 100m 200m)
+Rop0 ref inp 10k
+C1  inp 0 0.47n
+Bop0 out0 0 V = max(0.05, min(29.5, 1.0e4*(V(inp) - V(rs))))
+Rop  out0 out 1k
+Cop  out 0 1n
+Rg1  out qg 2.2k
+Rg2  qg 0 100k
+Cg   qg 0 1n
+Mqs  B qg rs rs M2N7000
+Rrs  rs 0 100
+Crs  rs 0 10p
+Rld  vs B 1k
+Cvn2 inp2 0 1u
+Rvn2 inp inp2 0
+.model M2N7000 NMOS(Level=1 Vto=2.1 Kp=0.07 Lambda=0.01)
+.options reltol=1e-4 vntol=1e-6 abstol=1e-12
+.control
+tran 10u 20m
+meas tran vmax max v(rs) from=1m to=20m
+meas tran vmean avg v(rs) from=15m to=20m
+meas tran t90 trig v(rs) val=0.05 rise=1 targ v(rs) val=0.449 rise=1
+print vmax vmean t90
+.endc
+.end
