@@ -89,6 +89,17 @@
 			(outputdirectory "")
 		)
 	)
+	(gr_text "30V IN"
+		(at 17.5 37.1 0)
+		(layer "F.SilkS")
+		(uuid "81a3d798-e870-4c7c-ae82-9ffa27a48108")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
 	(footprint "C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "012b15aa-dca7-462f-ae1e-d554a59e61a4")
